@@ -3,25 +3,31 @@ UTL
 209
 A RARE
 
-0;1;3;2
+0;1;3;2;1001
 18
 23308
 218103850
 18
 23308
 218103850
+3
+6
 T: Alternate Currency
 
-0;1;1
+0;1;1;1001
 104
 Ancient Mhoire Coin|Colosseum Coin|Dark Tusker Paw|Hero Token|Small Olthoi Venom Sac|Spectral Ingot
 1
+3
+6
 T: Aetherium Power Core
 
-0;1;1
+0;1;1;1001
 48
 Aetherium Power Core|Aetherium-infused Gear
 1
+3
+6
 T: Quest Items
 
 0;10;1
@@ -42,7 +48,7 @@ Aetheria
 27660
 218103809
 3
-4
+6
 T: Level 4+ Aetheria
 
 0;1;1;13;13;13;1001
@@ -69,7 +75,7 @@ Ancient Falatacot Trinket|Ancient Empyrean Trinket
 4
 11
 3
-4
+6
 T: Clay Figurine
 
 0;10;1;1001
@@ -81,10 +87,12 @@ Clay Figurine
 1
 T: Ulgrim's Scroll
 
-0;1;1
+0;1;1;1001
 20
 Ulgrim's Scroll
 1
+3
+6
 T: Ancient Key (Healers Heart)
 
 0;10;7;1;12;1;1
@@ -110,7 +118,7 @@ T: Tessera
 Tessera
 1
 3
-4
+6
 T: Sturdy Iron Key
 
 0;1;1;1001
@@ -118,7 +126,7 @@ T: Sturdy Iron Key
 Sturdy Iron Key
 1
 3
-4
+6
 T: Sturdy Steel Key
 
 0;1;1;1001
@@ -126,7 +134,7 @@ T: Sturdy Steel Key
 Sturdy Steel Key
 1
 3
-4
+6
 T: Virindi Singularity Key
 
 0;1;1;1004;1001
@@ -138,7 +146,7 @@ Virindi Singularity Key
 150
 999
 3
-4
+6
 T: VoD Keys
 
 0;1;1;1001
@@ -146,7 +154,7 @@ T: VoD Keys
 Mangled Dark Key|Twisted Dark Key
 1
 3
-4
+6
 T: Mana Forge Key
 
 0;1;1;1001
@@ -154,7 +162,7 @@ T: Mana Forge Key
 Mana Forge Key
 1
 3
-4
+6
 T: Motes
 
 0;1;1;7;1001
@@ -164,7 +172,7 @@ Pyreal Mote|Pyreal Sliver|Pyreal Nugget|Pyreal Bar|Pyreal Ingot
 3
 8
 3
-4
+6
 T: Little Green Seeds
 
 0;1;1;1001;9999
@@ -172,7 +180,7 @@ T: Little Green Seeds
 Little Green Seeds
 1
 3
-4
+6
 6
 true
 T: Moarsmuck
@@ -182,13 +190,15 @@ T: Moarsmuck
 Moarsmuck
 1
 3
-4
+6
 T: GY Trophies
 
-0;1;1
+0;1;1;1001
 78
 (Pyre Shroud)|(Ornate Bone Key)|( of Hands$)|( of Eyes$)|(Jester's Token)
 1
+3
+6
 T: DI Trophies
 
 0;1;1;1001
@@ -196,7 +206,7 @@ T: DI Trophies
 Degenerate Shadow Essence|Depraved Shadow Essence|Mukkir Biaka Eye|Mukkir Hellion Eye|Fouled Remoran Fin|Dark Remoran Fin|Glissnal Sleech Shell|Ehlyis Sleech Shell|Sodden Ruschk Arm|Shambling Ruschk Arm|Black Coral Golem Chunk|Blighted Coral Golem Chunk
 1
 3
-4
+6
 T: Vissidal Trophies
 
 0;1;1;1;1001
@@ -207,7 +217,7 @@ T: Vissidal Trophies
 Shallows Shredder Fin|Moarsman Tooth|Niffis Tentacle|Remoran Egg
 1
 3
-8
+6
 T: Pyre Skeleton Jaw
 
 0;10;1
@@ -231,16 +241,20 @@ Decaying Zombie Brain
 1
 T: Enchanted Bone Fragment
 
-0;1;1
+0;1;1;1001
 28
 Enchanted Bone Fragment
 1
+3
+6
 T: Dire Champion Token
 
-0;1;1
+0;1;1;1001
 24
 Dire Champion Token
 1
+3
+6
 T: Mana Shards
 
 0;1;1;1001
@@ -248,7 +262,7 @@ T: Mana Shards
 Pristine Mana Shard
 1
 3
-4
+6
 T: Blighted Mana Crystal
 
 0;10;7;1
@@ -265,7 +279,7 @@ T: Level 8 Comps
 ^Glyph of|^Quill of | Ink$
 1
 3
-4
+6
 T: Armoredillo Trophies
 
 0;1;1;12;1001
@@ -276,7 +290,7 @@ Armoredillo (Hide|Spine)
 0
 218103822
 3
-4
+6
 T: GromnieTrophies
 
 0;1;1;7;1001
@@ -285,8 +299,8 @@ Gromnie Tooth
 1
 3
 8
-4
-12
+3
+6
 T: Golem Trophies
 
 0;1;1;1001
@@ -294,7 +308,7 @@ T: Golem Trophies
 Diamond Heart
 1
 3
-8
+6
 T: Olthoi Trophies
 
 0;1;1;7;1003;1001
@@ -306,7 +320,7 @@ Olthoi Ripper Spine|Olthoi Slasher Carapace|Olthoi Slayer Carapace|Olthoi Larvae
 5
 274
 3
-4
+6
 T: NinjaTrophies
 
 0;1;1;7;1001;9999
@@ -316,7 +330,7 @@ Golden Shuriken of Tanada
 3
 8
 3
-4
+6
 6
 true
 T: Crystal Trophies
@@ -326,13 +340,15 @@ T: Crystal Trophies
 Cracked Shard|Tiny Shard|Small Shard|Crystalline Shard
 1
 3
-4
+6
 T: Shadow Trophies
 
-0;1;1
+0;1;1;1001
 30
 Dark (Speck|Sliver|Shard)
 1
+3
+6
 T: Eater Trophies (Low Burden)
 
 0;1;1;1001
@@ -347,8 +363,8 @@ T: Eater Trophies (Hi Burden)
 75
 Viamontian Torso|Aluvian Leg|Gharu.ndim Arm|Half-Digested Virindi Mask
 1
-4
-36
+3
+6
 6
 true
 T: Hides and Robes
@@ -358,7 +374,7 @@ T: Hides and Robes
 Splinter of Wood|Hoary Mattekar Hide|Plaguefang's Hide|Slasher Reedshark Hide|Reaper Reedshark Hide|Canescent Mattekar Pelt|Robe of the Tundra
 1
 3
-4
+6
 T: Wasp Wing
 
 0;1;7;1;1003;1001
@@ -369,8 +385,8 @@ T: Wasp Wing
 1
 4
 50
-4
-30
+3
+6
 T: Coalesced Mana
 
 0;1;1;1003;1001;9999
@@ -379,8 +395,8 @@ Coalesced Mana
 1
 4
 50
-4
-20
+3
+6
 6
 true
 T: Captain's Resonator
@@ -400,14 +416,16 @@ Olthoi Claw
 1
 4
 80
-4
-30
+3
+6
 T: Siraluun Claw
 
-0;1;1
+0;1;1;1001
 18
 Siraluun Claw
 1
+3
+6
 T: Items for Assault Orb
 
 0;10;1
@@ -417,10 +435,12 @@ Reinforced Banner Haft|Falcon Banner|Falcon Crest
 1
 T:  (rare) Orbs
 
-0;1;1
+0;1;1;1001
 88
 Niffis Pearl|Nefane Pearl|Glowing Wisp Heart|Pulsating Wisp Heart|Sickly Wisp Heart
 1
+3
+6
 T: Peas
 
 0;1;7;3;1001
@@ -430,7 +450,7 @@ T: Peas
 12000
 19
 3
-4
+6
 T: Peerless Lockpick
 
 0;10;1;1000
@@ -512,8 +532,8 @@ Amuli
 9
 250
 28
-4
-12
+3
+6
 6
 true
 K: Decent Celdon
@@ -539,8 +559,8 @@ Celdon
 9
 260
 28
-4
-12
+3
+6
 6
 true
 K: Decent Haebrean with White
@@ -566,8 +586,8 @@ Haebrean|Knorr
 9
 255
 28
-4
-12
+3
+6
 24
 255
 255
@@ -597,8 +617,8 @@ Lorica
 9
 260
 28
-4
-12
+3
+6
 6
 true
 K: Decent Yoroi
@@ -624,8 +644,8 @@ Yoroi
 9
 255
 28
-4
-12
+3
+6
 6
 true
 K: Buckler + Kite Shield
@@ -645,8 +665,8 @@ Buckler|Kite Shield
 8
 750
 5
-4
-12
+3
+6
 6
 true
 K: Covenant Shield (MeleeD) w/ Imp7 and 3+ Banes
@@ -679,7 +699,7 @@ Brogard|Incantation of Impenetrability
 7
 176
 3
-8
+6
 K: Covenant Shield (MagicD) w/ Imp7 and 3+ Banes
 
 0;1;7;4;1;1;9;0;3;12;13;1001;9999
@@ -709,8 +729,8 @@ Brogard|Incantation of Impenetrability
 8
 7
 176
-4
-12
+3
+6
 6
 true
 K: Covenant Shield (MissileD) w/ Imp7 and 4+ Banes
@@ -739,8 +759,8 @@ Brogard|Incantation of Impenetrability
 8
 7
 159
-4
-12
+3
+6
 6
 true
 K: Covenant (Melee) w/ Imp7 and 3+ Banes
@@ -770,7 +790,7 @@ Brogard|Incantation of Impenetrability
 7
 176
 3
-8
+6
 K: Covenant (MagicD) w/ Imp7 and 3+ Banes
 
 0;1;7;4;1;9;0;3;12;13;1001;9999
@@ -797,8 +817,8 @@ Brogard|Incantation of Impenetrability
 8
 7
 176
-4
-12
+3
+6
 6
 true
 K: Covenant (MissileD) w/ Imp7 and 4+ Banes
@@ -824,8 +844,8 @@ Brogard|Incantation of Impenetrability
 8
 7
 159
-4
-12
+3
+6
 6
 true
 K: Dual 7/8 Clothing
@@ -847,8 +867,8 @@ Odif|Battlemage|Topheron|Nuhmudira
 10
 250
 109
-4
-32
+3
+6
 6
 true
 K: Dual 7/8 Jewelry
@@ -869,19 +889,22 @@ Odif|Battlemage|Topheron|Nuhmudira
 10
 250
 109
-4
-32
+3
+6
 6
 true
 K: Cloak
 
-0;10;7;12;1001
+0;10;7;12;3;1001
 2
 3
 3
 22
 134217728
 218103822
+9
+90
+160
 4
 18
 K: Epic on Set Armor
@@ -904,7 +927,7 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 1
 265
 3
-4
+6
 K: Epic on Set Helm/Gaunts/Solls
 
 0;1;11;4;9;3;3;1001
@@ -925,7 +948,7 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 1
 265
 3
-4
+6
 K: Epic on Armor + 2 Majors
 
 0;1;11;4;9;9;3;1001
@@ -947,7 +970,7 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 210
 28
 3
-4
+6
 K: Epic on H/G/S + 2 Majors
 
 0;1;11;4;9;9;3;1001
@@ -969,7 +992,7 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 240
 28
 3
-4
+6
 K: Epic on Armor + 1 Major
 
 0;1;11;4;9;9;3;1001
@@ -991,7 +1014,7 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 210
 28
 3
-4
+6
 K: Epic on H/G/S + 1 Major
 
 0;1;11;4;9;9;3;1001
@@ -1013,7 +1036,7 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 240
 28
 3
-4
+6
 K: Epic on Armor
 
 0;1;11;4;9;3;1001
@@ -1031,7 +1054,7 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 200
 28
 3
-4
+6
 K: Epic on H/G/S
 
 0;1;11;4;9;3;1001
@@ -1049,7 +1072,7 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 200
 28
 3
-4
+6
 K: Epic on Underwear
 
 0;1;7;11;9;1001
@@ -1063,7 +1086,7 @@ K: Epic on Underwear
 Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
 1
 3
-4
+6
 K: Epic on Jewelry
 
 0;1;7;9;1001
@@ -1074,7 +1097,7 @@ K: Epic on Jewelry
 Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
 1
 3
-4
+6
 K: Triple Major on Armor
 
 0;1;11;4;9;3;1001
@@ -1091,8 +1114,8 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 9
 200
 28
-4
-16
+3
+6
 K: Triple Major on H/G/S
 
 0;1;11;4;9;3;1001
@@ -1109,8 +1132,8 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 9
 240
 28
-4
-16
+3
+6
 K: Dual Major on Armor + Level 8
 
 0;1;11;4;9;9;3;1001
@@ -1131,8 +1154,8 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 9
 200
 28
-4
-16
+3
+6
 K: Dual Major on H/G/S + Level 8
 
 0;1;11;4;9;9;3;1001
@@ -1153,8 +1176,8 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 9
 245
 28
-4
-16
+3
+6
 K: Dual Major on Armor
 
 0;1;11;4;9;3;1001
@@ -1171,8 +1194,8 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 9
 200
 28
-4
-16
+3
+6
 K: Dual Major on H/G/S
 
 0;1;11;4;9;3;1001
@@ -1189,8 +1212,8 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 9
 250
 28
-4
-16
+3
+6
 K: Major on Set Armor
 
 0;1;11;4;9;3;3;5;5;5;5;1001
@@ -1223,7 +1246,7 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 0.3
 167772164
 3
-4
+6
 K: Major on Set H/G/S
 
 0;1;11;4;9;3;3;1001
@@ -1244,7 +1267,7 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 1
 265
 3
-4
+6
 K: Major on Armor + Level 8
 
 0;1;11;4;9;9;3;2;13;1001
@@ -1271,8 +1294,8 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 8
 7
 176
-4
-16
+3
+6
 K: Major on H/G/S + Level 8
 
 0;1;11;4;9;9;3;2;13;1001
@@ -1299,11 +1322,11 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 8
 7
 176
-4
-16
+3
+6
 K: Major on Armor (no wield req)
 
-0;1;11;4;9;3;2;13;5;5;5;5;13;1001
+0;1;11;4;9;3;2;13;5;5;5;5;13;1001;9999
 18
 32256
 218103822
@@ -1338,11 +1361,13 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 17
 3584
 218103822
-4
-16
+3
+6
+6
+true
 K: Major on H/G/S (no wield req)
 
-0;1;11;4;9;3;2;13;5;5;5;5;1001
+0;1;11;4;9;3;2;13;5;5;5;5;1001;9999
 16
 289
 218103822
@@ -1375,10 +1400,12 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 0.4
 167772164
 3
-4
+6
+6
+true
 K: Major on Armor (no wield req; missile activation; single slot)
 
-0;1;11;4;1;9;3;2;12;5;5;5;5;1001;9999
+0;1;11;4;1;9;3;2;12;5;5;5;5;1001
 18
 32256
 218103822
@@ -1413,10 +1440,8 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 16
 0.4
 167772164
-4
-16
+3
 6
-true
 K: Major on Underwear
 
 0;1;7;11;2;13;13;13;9;2;13;1001;9999
@@ -1447,8 +1472,8 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 8
 7
 176
-4
-12
+3
+6
 6
 true
 K: Major on Jewelry
@@ -1469,13 +1494,13 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 10
 270
 109
-4
-12
+3
+6
 6
 true
 K: Major Ward on Jewelry
 
-0;1;7;2;13;9;9;2;1001
+0;1;7;2;13;9;9;2;1001;9999
 3
 4
 11
@@ -1495,8 +1520,10 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 10
 260
 109
-4
-12
+3
+6
+6
+true
 K: Set Armor
 
 0;1;11;4;3;3;5;5;5;5;1001
@@ -1524,8 +1551,8 @@ K: Set Armor
 16
 0.3
 167772164
-4
-12
+3
+6
 K: Set H/G/S
 
 0;1;11;4;3;3;5;5;5;5;1001
@@ -1553,8 +1580,8 @@ K: Set H/G/S
 16
 0.3
 167772164
-4
-12
+3
+6
 K: Gaunts, Solls, Helms (Light Blue)
 
 0;1;11;4;1;1;1;14;1001;3
@@ -1579,14 +1606,14 @@ K: Gaunts, Solls, Helms (Light Blue)
 204
 10
 0.1
-4
-12
+3
+6
 9
 280
 28
 K: Gaunts, Solls, Helms (Red)
 
-0;1;11;4;1;1;1;14;1001;3
+0;1;11;4;1;1;1;14;1001;3;9999
 16
 289
 218103822
@@ -1608,11 +1635,13 @@ K: Gaunts, Solls, Helms (Red)
 0
 10
 0.1
-4
-12
+3
+6
 9
 285
 28
+6
+true
 K: Gaunts, Solls, Helms (Gold)
 
 0;1;11;4;1;1;1;14;1001;3;9999
@@ -1637,8 +1666,8 @@ K: Gaunts, Solls, Helms (Gold)
 46
 10
 0.1
-4
-12
+3
+6
 9
 285
 28
@@ -1668,8 +1697,8 @@ K: Gaunts, Solls, Helms (Green)
 17
 10
 0.1
-4
-12
+3
+6
 9
 285
 28
@@ -1715,8 +1744,8 @@ K: W: 2H 250 wield
 41
 220
 260
-4
-12
+3
+6
 K: W: 2H 270 wield
 
 0;1;7;4;1;1;1;3;4;3;2;5;5;12;1004;1001
@@ -1759,8 +1788,8 @@ K: W: 2H 270 wield
 41
 250
 280
-4
-12
+3
+6
 K: W: 2H 370 wield
 
 0;1;7;4;1;1;1;3;4;3;2;5;5;12;1004;1001
@@ -1804,7 +1833,7 @@ K: W: 2H 370 wield
 350
 390
 3
-8
+6
 K: W: 2H 400 wield
 
 0;1;7;4;1;1;1;3;4;3;2;5;5;12;1001
@@ -1844,7 +1873,7 @@ K: W: 2H 400 wield
 400
 160
 3
-8
+6
 K: W: 2H 420 wield
 
 0;1;7;4;1;1;1;3;4;3;2;5;5;3;1001
@@ -1884,7 +1913,7 @@ K: W: 2H 420 wield
 420
 160
 3
-8
+6
 K: W: 2H Pierc 270 wield
 
 0;1;7;4;1;3;2;5;5;3;10;12;12;1004;1001
@@ -1924,7 +1953,7 @@ Assagai|Corsesca|Pike
 250
 280
 3
-8
+6
 K: W: 2H Pierc 370 wield
 
 0;1;7;4;1;3;2;5;5;3;10;12;12;1004;1001
@@ -1964,7 +1993,7 @@ Assagai|Corsesca|Pike
 350
 390
 3
-8
+6
 K: W: 2H Pierc 400 wield
 
 0;1;7;4;1;3;2;5;5;3;10;12;12;1001
@@ -2000,7 +2029,7 @@ Assagai|Corsesca|Pike
 400
 160
 3
-8
+6
 K: W: 2H Pierc 420 wield
 
 0;1;7;4;1;3;2;5;5;3;10;12;3;1001
@@ -2036,7 +2065,7 @@ Assagai|Corsesca|Pike
 420
 160
 3
-8
+6
 K: W: Axe 370 wield
 
 0;1;7;4;1;2;3;5;5;3;10;12;13;1004;1001
@@ -2076,7 +2105,7 @@ Axe|Ono|Tungi|Shou-ono|Dolabra
 350
 390
 3
-8
+6
 K: W: Axe 400 wield
 
 0;1;7;4;1;2;3;5;5;3;10;12;13;1001
@@ -2112,7 +2141,7 @@ Axe|Ono|Tungi|Shou-ono|Dolabra
 1
 218103841
 3
-8
+6
 K: W: Axe 420 wield
 
 0;1;7;4;1;2;3;5;5;3;10;3;1001
@@ -2145,7 +2174,7 @@ Axe|Ono|Tungi|Shou-ono|Dolabra
 420
 160
 3
-8
+6
 K: W: Bow 360 wield
 
 0;1;7;1;4;1;5;3;12;5;1001
@@ -2173,7 +2202,7 @@ Bow$
 1.15
 29
 3
-8
+6
 K: W: Bow 375 wield
 
 0;1;7;1;4;1;5;3;3;5;1001
@@ -2201,7 +2230,7 @@ Bow$
 1.16
 29
 3
-8
+6
 K: W: Dagger 370 wield
 
 0;1;7;4;3;10;3;2;5;5;12;1004;1001;9999
@@ -2235,7 +2264,7 @@ K: W: Dagger 370 wield
 350
 390
 3
-8
+6
 6
 true
 K: W: Dagger 400 wield
@@ -2267,7 +2296,7 @@ K: W: Dagger 400 wield
 400
 160
 3
-8
+6
 6
 true
 K: W: Dagger 420 wield
@@ -2299,7 +2328,7 @@ K: W: Dagger 420 wield
 420
 160
 3
-8
+6
 6
 true
 K: W: Hammer 370 wield (non-elemental)
@@ -2341,7 +2370,7 @@ Hammer
 350
 390
 3
-8
+6
 K: W: Hammer 400 wield (non-elemental)
 
 0;1;7;4;1;12;2;3;5;5;12;3;10;1001
@@ -2377,7 +2406,7 @@ Hammer
 4
 24
 3
-8
+6
 K: W: Hammer 420 wield (non-elemental)
 
 0;1;7;4;1;12;2;3;5;5;3;3;10;1001
@@ -2413,7 +2442,7 @@ Hammer
 4
 25
 3
-8
+6
 K: W: Jitte 370 wield
 
 0;1;7;4;1;3;10;3;2;5;5;12;1004;1001;9999
@@ -2450,7 +2479,7 @@ Jitte
 350
 390
 3
-8
+6
 6
 true
 K: W: Jitte 400 wield
@@ -2485,7 +2514,7 @@ Jitte
 400
 160
 3
-8
+6
 6
 true
 K: W: Jitte 420 wield
@@ -2520,7 +2549,7 @@ Jitte
 420
 160
 3
-8
+6
 6
 true
 K: W: Mace 370 wield
@@ -2559,7 +2588,7 @@ K: W: Mace 370 wield
 350
 390
 3
-8
+6
 6
 true
 K: W: Mace 400 wield
@@ -2594,7 +2623,7 @@ K: W: Mace 400 wield
 400
 160
 3
-8
+6
 6
 true
 K: W: Mace 420 wield
@@ -2629,7 +2658,7 @@ K: W: Mace 420 wield
 420
 160
 3
-8
+6
 6
 true
 K: W: Staff 370 wield
@@ -2665,7 +2694,7 @@ K: W: Staff 370 wield
 350
 390
 3
-8
+6
 K: W: Staff 400 wield
 
 0;1;7;4;5;5;3;10;2;3;12;1001
@@ -2695,7 +2724,7 @@ K: W: Staff 400 wield
 400
 160
 3
-8
+6
 K: W: Staff 420 wield
 
 0;1;7;4;5;5;3;10;2;3;12;1001
@@ -2725,7 +2754,7 @@ K: W: Staff 420 wield
 420
 160
 3
-8
+6
 K: W: Spear 370 wield
 
 0;1;7;4;5;5;3;10;2;3;12;1004;1001
@@ -2759,7 +2788,7 @@ K: W: Spear 370 wield
 350
 390
 3
-8
+6
 K: W: Spear 400 wield
 
 0;1;7;4;5;5;3;10;2;3;12;1001
@@ -2789,7 +2818,7 @@ K: W: Spear 400 wield
 400
 160
 3
-8
+6
 K: W: Spear 420 wield
 
 0;1;7;4;5;5;3;10;2;3;3;1001
@@ -2819,7 +2848,7 @@ K: W: Spear 420 wield
 420
 160
 3
-8
+6
 K: W: Sword 370 wield
 
 0;1;7;4;5;5;2;3;12;10;3;1004;1001
@@ -2853,7 +2882,7 @@ K: W: Sword 370 wield
 350
 390
 3
-8
+6
 K: W: Sword 400 wield
 
 0;1;7;4;3;10;5;5;2;3;12;1001
@@ -2883,7 +2912,7 @@ K: W: Sword 400 wield
 400
 160
 3
-8
+6
 K: W: Sword 420 wield
 
 0;1;7;4;3;10;5;5;2;3;3;1001
@@ -2913,7 +2942,7 @@ K: W: Sword 420 wield
 420
 160
 3
-8
+6
 K: W: UA 370 wield
 
 0;1;7;4;5;5;2;3;10;3;12;1004;1001
@@ -2947,7 +2976,7 @@ K: W: UA 370 wield
 350
 390
 3
-8
+6
 K: W: UA 400 wield
 
 0;1;7;4;5;5;3;10;2;3;12;1001
@@ -2977,7 +3006,7 @@ K: W: UA 400 wield
 400
 160
 3
-8
+6
 K: W: UA 420 wield
 
 0;1;7;4;5;5;3;10;2;3;3;1001
@@ -3007,7 +3036,7 @@ K: W: UA 420 wield
 420
 160
 3
-8
+6
 K: W: XBow 360 wield
 
 0;1;7;1;4;5;5;3;12;1001
@@ -3032,7 +3061,7 @@ Crossbow$
 360
 160
 3
-8
+6
 K: W: XBow 375 wield
 
 0;1;7;1;4;5;5;3;12;1001
@@ -3057,7 +3086,7 @@ Crossbow$
 375
 160
 3
-8
+6
 K: W: TW 360 wield
 
 0;1;7;1;4;1;5;3;12;5;1001
@@ -3085,7 +3114,7 @@ Atlal|Slingshot
 1.14
 29
 3
-8
+6
 K: W: TW 375 wield
 
 0;1;7;1;4;1;5;3;3;5;1001
@@ -3113,7 +3142,7 @@ Atlal|Slingshot
 1.15
 29
 3
-8
+6
 K: Wand 0 Wield
 
 0;1;7;4;5;2;5;1;1001
@@ -3134,8 +3163,8 @@ K: Wand 0 Wield
 10
 Staff
 1
-4
-12
+3
+6
 K: Wand 330 Wield
 
 0;1;7;4;5;5;12;5;1001
@@ -3156,8 +3185,8 @@ K: Wand 330 Wield
 12
 1.069
 152
-4
-16
+3
+6
 K: Wand 355 Wield
 
 0;1;7;4;5;5;12;5;1001
@@ -3179,7 +3208,7 @@ K: Wand 355 Wield
 1.099
 152
 3
-8
+6
 K: Wand 375 Wield
 
 0;1;7;4;5;5;12;5;1001
@@ -3201,7 +3230,7 @@ K: Wand 375 Wield
 1.1
 152
 3
-8
+6
 K: Low Req Trinkets
 
 0;1;7;12;4;2;2;2;8;9;1001;9999
@@ -3228,13 +3257,13 @@ K: Low Req Trinkets
 Blessing
 Bane|Jumping|Deception|Attunement
 1
-4
-32
+3
+6
 6
 true
 K: Bright Red Difforsa
 
-0;1;7;1;1;14;9999
+0;1;7;1;1;14;9999;1001
 3
 2
 13
@@ -3251,9 +3280,11 @@ Difforsa
 0.1
 6
 true
+3
+6
 K: Bright Red with Black Shoulders Amuli Coat
 
-0;1;7;1;15;14;9999
+0;1;7;1;15;14;9999;1001
 3
 2
 15
@@ -3274,6 +3305,8 @@ Amuli Coat (Collar/Shoulder)
 0.1
 6
 true
+3
+6
 K: Bright Red Solls for Hans
 
 0;10;7;1;14
@@ -3306,7 +3339,7 @@ Sollerets
 0.1
 K: Gold Veined Celdon
 
-0;1;7;1;15
+0;1;7;1;15;1001
 3
 2
 11
@@ -3319,9 +3352,11 @@ Celdon
 10
 0.1
 Celdon (Veins)
+3
+6
 K: Orange Veined Celdon BP
 
-0;1;7;1;15;9999
+0;1;7;1;15;9999;1001
 3
 2
 23
@@ -3336,9 +3371,11 @@ Celdon Breastplate
 Celdon (Veins)
 6
 true
+3
+6
 K: Orange w/ white veins Celdon Sleeves
 
-0;1;7;1;1;15;15;9999
+0;1;7;1;1;15;15;9999;1001
 3
 2
 11
@@ -3363,9 +3400,11 @@ Celdon (Base)
 Celdon (Veins)
 6
 true
+3
+6
 K: Red w/ silver veins Celdon
 
-0;1;7;1;15;15
+0;1;7;1;15;15;1001
 3
 2
 17
@@ -3385,9 +3424,11 @@ Celdon (Base)
 10
 0.1
 Celdon (Veins)
+3
+6
 K: Red w/ red veins Celdon
 
-0;1;7;1;15;15
+0;1;7;1;15;15;1001
 3
 2
 28
@@ -3407,9 +3448,11 @@ Celdon (Base)
 10
 0.1
 Celdon (Veins)
+3
+6
 K: Violet veined celdon sleeves for darei
 
-0;1;7;1;15;9999
+0;1;7;1;15;9999;1001
 3
 2
 19
@@ -3424,9 +3467,11 @@ Celdon Sleeves
 Celdon (Veins)
 6
 true
+3
+6
 K: Orange shoulder Amuli Coat
 
-0;1;7;1;15;9999
+0;1;7;1;15;9999;1001
 3
 2
 15
@@ -3441,9 +3486,11 @@ Amuli Coat
 Amuli Coat (Collar/Shoulder)
 6
 true
+3
+6
 K: Red shoulder Amuli Coat
 
-0;1;7;1;15;9999
+0;1;7;1;15;9999;1001
 3
 2
 15
@@ -3458,9 +3505,11 @@ Amuli Coat
 Amuli Coat (Collar/Shoulder)
 6
 true
+3
+6
 K: Violet trimmed Amuli Legs
 
-0;1;7;1;15;9999
+0;1;7;1;15;9999;1001
 3
 2
 14
@@ -3475,9 +3524,11 @@ Amuli Leg
 Amuli Legs (Trim)
 6
 true
+3
+6
 K: Red Yoroi
 
-0;1;7;1;15
+0;1;7;1;15;1001
 3
 2
 34
@@ -3490,9 +3541,11 @@ Yoroi Breastplate|Yoroi Girth
 10
 0.1
 Celdon (Veins)
+3
+6
 K: Gold Studded Leather for Alexia
 
-0;1;7;1;1;16;9999
+0;1;7;1;1;16;9999;1001
 3
 2
 20
@@ -3510,9 +3563,11 @@ Bracers|Girth
 1
 6
 true
+3
+6
 K: White Diforsa Vambraces for LR
 
-0;1;7;12;1;15;9999
+0;1;7;12;1;15;9999;1001
 3
 2
 17
@@ -3530,6 +3585,8 @@ Diforsa
 Celdon (Veins)
 6
 true
+3
+6
 S: Alabaster
 
 0;2;2;3;5;1001
