@@ -1,6 +1,6 @@
 UTL
 1
-209
+211
 A RARE
 
 0;1;3;2;1001
@@ -1039,7 +1039,7 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 6
 K: Epic on Armor
 
-0;1;11;4;9;3;1001
+0;1;11;4;9;3;5;5;5;5;1001
 18
 32256
 218103822
@@ -1051,13 +1051,25 @@ K: Epic on Armor
 Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
 1
 9
-200
+230
 28
+16
+0.4
+167772163
+16
+0.4
+167772166
+16
+0.4
+167772165
+16
+0.4
+167772164
 3
 6
 K: Epic on H/G/S
 
-0;1;11;4;9;3;1001
+0;1;11;4;9;3;5;5;5;5;1001
 16
 289
 218103822
@@ -1069,8 +1081,20 @@ K: Epic on H/G/S
 Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
 1
 9
-200
+230
 28
+16
+0.4
+167772163
+16
+0.4
+167772166
+16
+0.4
+167772165
+16
+0.4
+167772164
 3
 6
 K: Epic on Underwear
@@ -1100,7 +1124,7 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 6
 K: Triple Major on Armor
 
-0;1;11;4;9;3;1001
+0;1;11;4;9;3;5;5;5;5;1001
 18
 32256
 218103822
@@ -1112,13 +1136,25 @@ K: Triple Major on Armor
 Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
 3
 9
-200
+240
 28
+16
+0.4
+167772163
+16
+0.4
+167772166
+16
+0.4
+167772165
+16
+0.4
+167772164
 3
 6
 K: Triple Major on H/G/S
 
-0;1;11;4;9;3;1001
+0;1;11;4;9;3;5;5;5;5;1001
 16
 289
 218103822
@@ -1132,11 +1168,23 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 9
 240
 28
+16
+0.4
+167772163
+16
+0.4
+167772166
+16
+0.4
+167772165
+16
+0.4
+167772164
 3
 6
 K: Dual Major on Armor + Level 8
 
-0;1;11;4;9;9;3;1001
+0;1;11;4;9;9;3;5;5;5;5;1001
 18
 32256
 218103822
@@ -1152,13 +1200,25 @@ Incantation
 Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
 1
 9
-200
+240
 28
+16
+0.4
+167772163
+16
+0.4
+167772166
+16
+0.4
+167772165
+16
+0.4
+167772164
 3
 6
 K: Dual Major on H/G/S + Level 8
 
-0;1;11;4;9;9;3;1001
+0;1;11;4;9;9;3;5;5;5;5;1001
 16
 289
 218103822
@@ -1176,11 +1236,23 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 9
 245
 28
+16
+0.4
+167772163
+16
+0.4
+167772166
+16
+0.4
+167772165
+10
+0.4
+100
 3
 6
 K: Dual Major on Armor
 
-0;1;11;4;9;3;1001
+0;1;11;4;9;3;5;5;5;5;1001
 18
 32256
 218103822
@@ -1194,11 +1266,23 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 9
 200
 28
+16
+0.4
+167772163
+16
+0.4
+167772166
+16
+0.4
+167772165
+16
+0.4
+167772164
 3
 6
 K: Dual Major on H/G/S
 
-0;1;11;4;9;3;1001
+0;1;11;4;9;3;5;5;5;5;1001
 16
 289
 218103822
@@ -1212,6 +1296,18 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 9
 250
 28
+16
+0.4
+167772163
+16
+0.4
+167772166
+16
+0.4
+167772165
+16
+0.4
+167772164
 3
 6
 K: Major on Set Armor
@@ -1270,7 +1366,7 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 6
 K: Major on Armor + Level 8
 
-0;1;11;4;9;9;3;2;13;1001
+0;1;11;4;9;9;3;2;13;1001;9999
 18
 32256
 218103822
@@ -1296,9 +1392,11 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 176
 3
 6
+6
+true
 K: Major on H/G/S + Level 8
 
-0;1;11;4;9;9;3;2;13;1001
+0;1;11;4;9;9;3;2;13;1001;9999
 16
 289
 218103822
@@ -1324,6 +1422,8 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 176
 3
 6
+6
+true
 K: Major on Armor (no wield req)
 
 0;1;11;4;9;3;2;13;5;5;5;5;13;1001;9999
@@ -1405,7 +1505,7 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 true
 K: Major on Armor (no wield req; missile activation; single slot)
 
-0;1;11;4;1;9;3;2;12;5;5;5;5;1001
+0;1;11;4;1;9;3;2;12;5;5;5;5;1001;9999
 18
 32256
 218103822
@@ -1442,6 +1542,8 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 167772164
 3
 6
+6
+true
 K: Major on Underwear
 
 0;1;7;11;2;13;13;13;9;2;13;1001;9999
@@ -1526,7 +1628,7 @@ Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lock
 true
 K: Set Armor
 
-0;1;11;4;3;3;5;5;5;5;1001
+0;1;11;4;3;3;5;5;5;5;1001;9999
 18
 32256
 218103822
@@ -1553,9 +1655,11 @@ K: Set Armor
 167772164
 3
 6
+6
+true
 K: Set H/G/S
 
-0;1;11;4;3;3;5;5;5;5;1001
+0;1;11;4;3;3;5;5;5;5;1001;9999
 16
 289
 218103822
@@ -1582,6 +1686,8 @@ K: Set H/G/S
 167772164
 3
 6
+6
+true
 K: Gaunts, Solls, Helms (Light Blue)
 
 0;1;11;4;1;1;1;14;1001;3
@@ -3339,7 +3445,7 @@ Sollerets
 0.1
 K: Gold Veined Celdon
 
-0;1;7;1;15;1001
+0;1;7;1;15;1001;9999
 3
 2
 11
@@ -3354,6 +3460,8 @@ Celdon
 Celdon (Veins)
 3
 6
+6
+true
 K: Orange Veined Celdon BP
 
 0;1;7;1;15;9999;1001
@@ -3373,6 +3481,25 @@ Celdon (Veins)
 true
 3
 6
+K: Red Veined Celdon
+
+0;1;7;1;15;1001;9999
+3
+2
+11
+Celdon
+1
+36
+226
+0
+0
+10
+0.1
+Celdon (Veins)
+3
+6
+6
+true
 K: Orange w/ white veins Celdon Sleeves
 
 0;1;7;1;1;15;15;9999;1001
@@ -3531,8 +3658,8 @@ K: Red Yoroi
 0;1;7;1;15;1001
 3
 2
-34
-Yoroi Breastplate|Yoroi Girth
+10
+Yoroi
 1
 36
 144
@@ -3603,7 +3730,7 @@ S: Alabaster
 32
 S: Aquamarine
 
-0;2;2;3;5;1001
+0;2;2;3;5;1001;9999
 9
 13
 131
@@ -3615,6 +3742,8 @@ S: Aquamarine
 167772169
 4
 20
+6
+true
 S: Azurite
 
 0;2;2;3;5;1001
@@ -3645,7 +3774,7 @@ S: Armoredillo Hide
 32
 S: Black Garnet
 
-0;2;2;3;5;1001
+0;2;2;3;5;1001;9999
 9
 15
 131
@@ -3657,6 +3786,8 @@ S: Black Garnet
 167772169
 3
 4
+6
+true
 S: Black Opal
 
 0;2;2;3;5;1001
@@ -3843,7 +3974,7 @@ S: Iron
 12
 S: Ivory
 
-0;2;12;5;1001
+0;2;12;5;1001;9999
 9
 51
 131
@@ -3852,6 +3983,8 @@ S: Ivory
 167772169
 4
 20
+6
+true
 S: Jet
 
 0;2;2;3;5;1001
@@ -3970,7 +4103,7 @@ S: Pyreal
 20
 S: Red Garnet
 
-0;2;2;3;5;1001
+0;2;2;3;5;1001;9999
 9
 35
 131
@@ -3982,6 +4115,8 @@ S: Red Garnet
 167772169
 3
 4
+6
+true
 S: Reed Shark Hide
 
 0;2;2;3;5;1001
@@ -4088,7 +4223,7 @@ S: Velvet
 true
 S: White Sapphire
 
-0;2;2;3;5;1001
+0;2;2;3;5;1001;9999
 9
 47
 131
@@ -4100,6 +4235,8 @@ S: White Sapphire
 167772169
 4
 20
+6
+true
 S: Wool
 
 0;2;2;3;5;1001
@@ -4146,7 +4283,7 @@ S: Zircon
 true
 S: Silver for Sale
 
-0;2;2;3;3;5;1001
+0;2;2;3;3;5;1001;9999
 9
 63
 131
@@ -4161,6 +4298,8 @@ S: Silver for Sale
 167772169
 4
 32
+6
+true
 S: Leather for Sale
 
 0;2;2;3;3;5;1001;9999
@@ -4234,9 +4373,21 @@ S: Anything for Sale
 32
 6
 true
+K: Encapsulated Spirit
+
+0;10;1;7;1000
+4
+24
+Encapsulated Spirit
+1
+3
+8
+9
+300
+54
 K: Wasp Essence (50)
 
-0;10;1;7;1000;1003
+0;10;1;7;1000;1003;9999
 2
 24
 Wasp Essence \(50\)
@@ -4248,9 +4399,11 @@ Wasp Essence \(50\)
 54
 5
 120
+6
+true
 K: Wasp Essence (80)
 
-0;10;1;7;1000;1003
+0;10;1;7;1000;1003;9999
 2
 24
 Wasp Essence \(80\)
@@ -4262,9 +4415,11 @@ Wasp Essence \(80\)
 54
 5
 140
+6
+true
 K: Wasp Essence (100)
 
-0;10;1;7;1000;1003
+0;10;1;7;1000;1003;9999
 0
 25
 Wasp Essence \(100\)
@@ -4276,6 +4431,8 @@ Wasp Essence \(100\)
 54
 5
 180
+6
+true
 SalvageCombine
 375
 1
