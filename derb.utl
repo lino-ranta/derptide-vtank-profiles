@@ -1,6 +1,6 @@
 UTL
 1
-210
+207
 A RARE
 
 0;1;3;2;1001
@@ -37,7 +37,7 @@ Coda|Tattered Virindi Cloak|Forager Captain's Resonator
 1
 T: Red Aetheria
 
-0;1;1;13;13;1001
+0;1;1;13;13;1001;9999
 13
 Aetheria
 1
@@ -49,6 +49,8 @@ Aetheria
 218103809
 3
 6
+6
+true
 T: Level 4+ Aetheria
 
 0;1;1;13;13;13;1001
@@ -275,8 +277,8 @@ Blighted Mana Crystal
 T: Level 8 Comps
 
 0;1;1;1001
-31
-^Glyph of|^Quill of | Ink$
+40
+^Glyph of|^Quill of | Ink$ |^Ink of
 1
 3
 6
@@ -930,9 +932,9 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregn
 265
 3
 6
-K: Epic on Set Helm/Gaunts/Solls
+K: Epic on Set H/G/S
 
-0;1;11;4;9;3;3;1001
+0;1;11;4;9;3;3;5;5;5;5;1001
 16
 289
 218103822
@@ -949,6 +951,18 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregn
 8
 1
 265
+16
+0.4
+167772163
+16
+0.4
+167772166
+16
+0.4
+167772165
+16
+0.4
+167772164
 3
 6
 K: Epic on Armor + 2 Majors
@@ -1041,7 +1055,7 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregn
 6
 K: Epic on Armor
 
-0;1;11;4;9;3;5;5;5;5;1001
+0;1;11;4;9;3;5;5;5;5;1;1;1001
 18
 32256
 218103822
@@ -1067,6 +1081,12 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregn
 16
 0.4
 167772164
+23
+^((?!Covenant).)*$
+1
+22
+^((?!Olthoit).)*$
+1
 3
 6
 K: Epic on H/G/S
@@ -1101,7 +1121,7 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregn
 6
 K: Epic on Underwear
 
-0;1;7;11;9;1001
+0;1;7;11;9;2;1001
 3
 3
 16
@@ -1111,22 +1131,28 @@ K: Epic on Underwear
 ^Epic
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
+10
+370
+109
 3
 6
 K: Epic on Jewelry
 
-0;1;7;9;1001
+0;1;7;9;2;1001
 3
 4
 163
 ^Epic
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
+10
+370
+109
 3
 6
 K: Triple Major on Armor
 
-0;1;11;4;9;3;5;5;5;5;1001
+0;1;11;4;9;3;5;5;5;5;1;1;1001
 18
 32256
 218103822
@@ -1152,11 +1178,17 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregn
 16
 0.4
 167772164
+23
+^((?!Covenant).)*$
+1
+21
+^((?!Olthoi).)*$
+1
 3
 6
 K: Triple Major on H/G/S
 
-0;1;11;4;9;3;5;5;5;5;1001
+0;1;11;4;9;3;5;5;5;5;1001;1;1
 16
 289
 218103822
@@ -1184,9 +1216,15 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregn
 167772164
 3
 6
+23
+^((?!Covenant).)*$
+1
+21
+^((?!Olthoi).)*$
+1
 K: Dual Major on Armor + Level 8
 
-0;1;11;4;9;9;3;5;5;5;5;1001
+0;1;11;4;9;9;3;5;5;5;5;1;1;1001
 18
 32256
 218103822
@@ -1216,11 +1254,17 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregn
 16
 0.4
 167772164
+23
+^((?!Covenant).)*$
+1
+21
+^((?!Olthoi).)*$
+1
 3
 6
 K: Dual Major on H/G/S + Level 8
 
-0;1;11;4;9;9;3;5;5;5;5;1001
+0;1;11;4;9;9;3;5;5;5;5;1;1;1001
 16
 289
 218103822
@@ -1250,11 +1294,17 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregn
 10
 0.4
 100
+23
+^((?!Covenant).)*$
+1
+21
+^((?!Olthoi).)*$
+1
 3
 6
 K: Dual Major on Armor
 
-0;1;11;4;9;3;5;5;5;5;1001
+0;1;11;4;9;3;5;5;5;5;1;1;1001
 18
 32256
 218103822
@@ -1280,11 +1330,17 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregn
 16
 0.4
 167772164
+23
+^((?!Covenant).)*$
+1
+21
+^((?!Olthoi).)*$
+1
 3
 6
 K: Dual Major on H/G/S
 
-0;1;11;4;9;3;5;5;5;5;1001
+0;1;11;4;9;3;5;5;5;5;1;1;1001
 16
 289
 218103822
@@ -1310,11 +1366,17 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregn
 16
 0.4
 167772164
+23
+^((?!Covenant).)*$
+1
+21
+^((?!Olthoi).)*$
+1
 3
 6
 K: Major on Set Armor
 
-0;1;11;4;9;3;3;5;5;5;5;1001
+0;1;11;4;9;3;3;5;5;5;5;1;1;1001
 18
 32256
 218103822
@@ -1343,11 +1405,17 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregn
 16
 0.4
 167772164
+23
+^((?!Covenant).)*$
+1
+22
+^((?!Olthoit).)*$
+1
 3
 6
 K: Major on Set H/G/S
 
-0;1;11;4;9;3;3;5;5;5;5;1001
+0;1;11;4;9;3;3;5;5;5;5;1;1;1001
 16
 289
 218103822
@@ -1376,6 +1444,12 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregn
 16
 0.4
 167772164
+24
+^((?!Convenant).)*$
+1
+21
+^((?!Olthoi).)*$
+1
 3
 6
 K: Major on Armor + Level 8
@@ -1781,98 +1855,6 @@ K: Gaunts, Solls, Helms (Green)
 9
 285
 28
-K: W: 2H 250 wield
-
-0;1;7;4;1;1;1;3;4;3;2;5;5;12;1004;1001;9999
-3
-1
-14
-7
-167772169
-22
-^((?!Assagai).)*$
-1
-23
-^((?!Corsesca).)*$
-1
-19
-^((?!Pike).)*$
-1
-15
-14
-218103842
-16
-0.5
-167772171
-9
-41
-159
-9
-41
-159
-17
-1.06
-167772172
-10
-1.06
-29
-10
-250
-160
-14
-41
-220
-260
-3
-6
-6
-true
-K: W: 2H 270 wield
-
-0;1;7;4;1;1;1;3;4;3;2;5;5;12;1004;1001;9999
-3
-1
-14
-7
-167772169
-22
-^((?!Assagai).)*$
-1
-23
-^((?!Corsesca).)*$
-1
-19
-^((?!Pike).)*$
-1
-15
-16
-218103842
-16
-0.5
-167772171
-9
-41
-159
-9
-41
-159
-17
-1.08
-167772172
-10
-1.08
-29
-10
-270
-160
-14
-41
-250
-280
-3
-6
-6
-true
 K: W: 2H 370 wield
 
 0;1;7;4;1;1;1;3;4;3;2;5;5;12;1004;1001;9999
@@ -1921,7 +1903,7 @@ K: W: 2H 370 wield
 true
 K: W: 2H 400 wield
 
-0;1;7;4;1;1;1;3;4;3;2;5;5;12;1001;9999
+0;1;7;4;1;1;1;3;4;3;2;5;5;12;1001
 3
 1
 14
@@ -1937,10 +1919,10 @@ K: W: 2H 400 wield
 ^((?!Pike).)*$
 1
 15
-31
+36
 218103842
 16
-0.5
+0.4
 167772171
 9
 41
@@ -1959,8 +1941,6 @@ K: W: 2H 400 wield
 160
 3
 6
-6
-true
 K: W: 2H 420 wield
 
 0;1;7;4;1;1;1;3;4;3;2;5;5;3;1001
@@ -1979,10 +1959,10 @@ K: W: 2H 420 wield
 ^((?!Pike).)*$
 1
 15
-32
+38
 218103842
 16
-0.5
+0.4
 167772171
 9
 41
@@ -2001,51 +1981,9 @@ K: W: 2H 420 wield
 160
 3
 6
-K: W: 2H Pierc 270 wield
-
-0;1;7;4;1;3;2;5;5;3;10;12;12;1004;1001;9999
-3
-1
-14
-7
-167772169
-26
-Assagai|Corsesca|Pike
-1
-9
-41
-159
-9
-41
-159
-17
-1.06
-167772172
-10
-1.06
-29
-15
-20
-218103842
-3
-5
-14
-2
-218103841
-10
-270
-160
-14
-41
-250
-280
-3
-6
-6
-true
 K: W: 2H Pierc 370 wield
 
-0;1;7;4;1;3;2;5;5;3;10;12;12;1004;1001;9999
+0;1;7;4;1;3;2;5;5;3;4;12;12;1004;1001;9999
 3
 1
 14
@@ -2069,8 +2007,9 @@ Assagai|Corsesca|Pike
 15
 31
 218103842
-4
-12
+16
+0.4
+167772160
 14
 2
 218103841
@@ -2087,7 +2026,7 @@ Assagai|Corsesca|Pike
 true
 K: W: 2H Pierc 400 wield
 
-0;1;7;4;1;3;2;5;5;3;10;12;12;1001;9999
+0;1;7;4;1;3;2;5;5;3;4;12;12;1001
 3
 1
 14
@@ -2109,10 +2048,11 @@ Assagai|Corsesca|Pike
 1.14
 29
 15
-32
+38
 218103842
-4
-12
+16
+0.4
+167772171
 14
 2
 218103841
@@ -2121,11 +2061,9 @@ Assagai|Corsesca|Pike
 160
 3
 6
-6
-true
 K: W: 2H Pierc 420 wield
 
-0;1;7;4;1;3;2;5;5;3;10;12;3;1001
+0;1;7;4;1;3;2;5;5;3;4;12;3;1001
 3
 1
 14
@@ -2147,10 +2085,11 @@ Assagai|Corsesca|Pike
 1.15
 29
 15
-34
+41
 218103842
-4
-12
+16
+0.4
+167772171
 14
 2
 218103841
@@ -2161,14 +2100,14 @@ Assagai|Corsesca|Pike
 6
 K: W: Axe 370 wield
 
-0;1;7;4;1;2;3;5;5;3;10;12;13;1004;1001;9999
+0;1;7;4;1;2;3;5;5;3;4;12;13;1004;1001;9999
 3
 1
 14
 7
 167772169
-35
-Axe|Ono|Tungi|Shou-ono|Dolabra
+15
+Axe|Silifi
 1
 9
 44
@@ -2183,10 +2122,11 @@ Axe|Ono|Tungi|Shou-ono|Dolabra
 1.13
 29
 15
-42
+55
 218103842
-4
-25
+17
+0.93
+167772171
 10
 370
 160
@@ -2203,7 +2143,7 @@ Axe|Ono|Tungi|Shou-ono|Dolabra
 true
 K: W: Axe 400 wield
 
-0;1;7;4;1;2;3;5;5;3;10;12;13;1001;9999
+0;1;7;4;1;2;3;5;5;3;4;12;13;1001
 3
 1
 14
@@ -2225,10 +2165,11 @@ Axe|Ono|Tungi|Shou-ono|Dolabra
 1.13
 29
 15
-45
+62
 218103842
-4
-25
+17
+0.93
+167772171
 10
 400
 160
@@ -2237,11 +2178,9 @@ Axe|Ono|Tungi|Shou-ono|Dolabra
 218103841
 3
 6
-6
-true
 K: W: Axe 420 wield
 
-0;1;7;4;1;2;3;5;5;3;10;3;1001;9999
+0;1;7;4;1;2;3;5;5;3;4;3;1001
 3
 1
 14
@@ -2263,17 +2202,16 @@ Axe|Ono|Tungi|Shou-ono|Dolabra
 1.15
 29
 15
-47
+66
 218103842
-4
-26
+17
+0.93
+167772171
 10
 420
 160
 3
 6
-6
-true
 K: W: Bow 360 wield
 
 0;1;7;1;4;1;5;3;12;5;1001
@@ -2330,45 +2268,9 @@ Bow$
 29
 3
 6
-K: W: Dagger 370 wield
+K: FW: Dagger 400 wield
 
-0;1;7;4;3;10;3;2;5;5;12;1004;1001;9999
-3
-1
-14
-7
-167772169
-15
-24
-218103842
-4
-16
-9
-45
-159
-9
-45
-159
-17
-1.14
-167772172
-10
-1.14
-29
-10
-370
-160
-14
-45
-350
-390
-3
-6
-6
-true
-K: W: Dagger 400 wield
-
-0;1;7;4;3;10;3;2;5;5;12;1001;9999
+0;1;7;4;3;4;3;2;5;5;12;1001;1
 3
 1
 14
@@ -2377,8 +2279,9 @@ K: W: Dagger 400 wield
 15
 28
 218103842
-4
-18
+17
+0.47
+167772171
 9
 45
 159
@@ -2396,11 +2299,12 @@ K: W: Dagger 400 wield
 160
 3
 6
-6
-true
-K: W: Dagger 420 wield
+19
+Dagger|Khanjar
+1
+K: FW: Dagger 420 wield
 
-0;1;7;4;3;10;3;2;5;5;3;1001;9999
+0;1;7;4;3;4;3;2;5;5;3;1001
 3
 1
 14
@@ -2409,8 +2313,9 @@ K: W: Dagger 420 wield
 15
 28
 218103842
-4
-19
+17
+0.47
+167772171
 9
 45
 159
@@ -2428,11 +2333,9 @@ K: W: Dagger 420 wield
 160
 3
 6
-6
-true
 K: W: Hammer 370 wield (non-elemental)
 
-0;1;7;4;1;12;2;3;5;5;12;3;10;1004;1001;9999
+0;1;7;4;1;12;2;3;5;5;12;3;4;1004;1001;9999
 3
 1
 14
@@ -2460,10 +2363,11 @@ Hammer
 370
 160
 15
-39
+55
 218103842
-4
-23
+17
+0.93
+167772171
 14
 44
 350
@@ -2474,7 +2378,7 @@ Hammer
 true
 K: W: Hammer 400 wield (non-elemental)
 
-0;1;7;4;1;12;2;3;5;5;12;3;10;1001;9999
+0;1;7;4;1;12;2;3;5;5;12;3;4;1001
 3
 1
 14
@@ -2502,17 +2406,16 @@ Hammer
 400
 160
 15
-42
+62
 218103842
-4
-24
+17
+0.93
+167772171
 3
 6
-6
-true
 K: W: Hammer 420 wield (non-elemental)
 
-0;1;7;4;1;12;2;3;5;5;3;3;10;1001;9999
+0;1;7;4;1;12;2;3;5;5;3;3;4;1001
 3
 1
 14
@@ -2540,14 +2443,13 @@ Hammer
 420
 160
 15
-44
+66
 218103842
-4
-25
+17
+0.93
+167772171
 3
 6
-6
-true
 K: W: Jitte 370 wield
 
 0;1;7;4;1;3;10;3;2;5;5;12;1004;1001;9999
@@ -2966,9 +2868,9 @@ K: W: Spear 420 wield
 6
 6
 true
-K: W: Sword 370 wield
+K: HW: Sword 370 wield
 
-0;1;7;4;5;5;2;3;12;10;3;1004;1001;9999
+0;1;7;4;5;5;2;3;12;4;3;1004;1001;1
 3
 1
 14
@@ -2989,10 +2891,11 @@ K: W: Sword 370 wield
 10
 370
 160
-4
-29
+16
+0.5
+167772171
 15
-49
+53
 218103842
 14
 44
@@ -3000,21 +2903,23 @@ K: W: Sword 370 wield
 390
 3
 6
-6
-true
-K: W: Sword 400 wield
+40
+Flamberge|Ken|Tachi|Takuba|Schlager
+1
+K: HW: Sword 400 wield
 
-0;1;7;4;3;10;5;5;2;3;12;1001;9999
+0;1;7;4;3;4;5;5;2;3;12;1001;1
 3
 1
 14
 7
 167772169
 15
-54
+59
 218103842
-4
-32
+16
+0.5
+167772171
 10
 1.13
 29
@@ -3032,21 +2937,23 @@ K: W: Sword 400 wield
 160
 3
 6
-6
-true
-K: W: Sword 420 wield
+40
+Flamberge|Ken|Tachi|Takuba|Schlager
+1
+K: HW: Sword 420 wield
 
-0;1;7;4;3;10;5;5;2;3;3;1001;9999
+0;1;7;4;3;4;5;5;2;3;3;1001;1
 3
 1
 14
 7
 167772169
 15
-56
+62
 218103842
-4
-34
+16
+0.5
+167772171
 10
 1.16
 29
@@ -3064,8 +2971,9 @@ K: W: Sword 420 wield
 160
 3
 6
-6
-true
+40
+Flamberge|Ken|Tachi|Takuba|Schlager
+1
 K: W: UA 370 wield
 
 0;1;7;4;5;5;2;3;10;3;12;1004;1001;9999
@@ -4470,6 +4378,40 @@ Wasp Essence \(100\)
 180
 6
 true
+K: Decent Sollerets
+
+0;1;7;1;4;3;5;5;5;5;1;1;1001
+3
+2
+14
+Sollerets
+1
+14
+6
+167772169
+9
+240
+28
+16
+0.4
+167772163
+16
+0.4
+167772166
+16
+0.4
+167772165
+16
+0.4
+167772164
+23
+^((?!Covenant).)*$
+1
+21
+^((?!Olthoi).)*$
+1
+3
+6
 SalvageCombine
 375
 1
