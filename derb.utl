@@ -1,6 +1,6 @@
 UTL
 1
-211
+210
 A RARE
 
 0;1;3;2;1001
@@ -893,9 +893,9 @@ Odif|Battlemage|Topheron|Nuhmudira
 6
 6
 true
-K: Cloak
+K: Cloak (90+)
 
-0;10;7;12;3;1001
+0;10;7;12;3;1001;9999
 2
 3
 3
@@ -907,6 +907,8 @@ K: Cloak
 160
 4
 18
+6
+true
 K: Epic on Set Armor
 
 0;1;11;4;9;3;3;1001
@@ -916,9 +918,9 @@ K: Epic on Set Armor
 14
 9
 167772169
-153
+163
 ^Epic
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
 9
 190
@@ -937,9 +939,9 @@ K: Epic on Set Helm/Gaunts/Solls
 14
 9
 167772169
-153
+163
 ^Epic
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
 9
 230
@@ -958,13 +960,13 @@ K: Epic on Armor + 2 Majors
 14
 9
 167772169
-153
+163
 ^Epic
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 2
 9
 210
@@ -980,13 +982,13 @@ K: Epic on H/G/S + 2 Majors
 14
 9
 167772169
-153
+163
 ^Epic
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 2
 9
 240
@@ -1002,13 +1004,13 @@ K: Epic on Armor + 1 Major
 14
 8
 167772169
-153
+163
 ^Epic
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
 9
 210
@@ -1024,13 +1026,13 @@ K: Epic on H/G/S + 1 Major
 14
 8
 167772169
-153
+163
 ^Epic
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
 9
 240
@@ -1046,9 +1048,9 @@ K: Epic on Armor
 14
 7
 167772169
-153
+163
 ^Epic
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
 9
 230
@@ -1076,9 +1078,9 @@ K: Epic on H/G/S
 14
 7
 167772169
-153
+163
 ^Epic
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
 9
 230
@@ -1105,9 +1107,9 @@ K: Epic on Underwear
 16
 222
 218103822
-153
+163
 ^Epic
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
 3
 6
@@ -1116,9 +1118,9 @@ K: Epic on Jewelry
 0;1;7;9;1001
 3
 4
-153
+163
 ^Epic
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
 3
 6
@@ -1131,9 +1133,9 @@ K: Triple Major on Armor
 14
 8
 167772169
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 3
 9
 240
@@ -1161,9 +1163,9 @@ K: Triple Major on H/G/S
 14
 8
 167772169
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 3
 9
 240
@@ -1191,13 +1193,13 @@ K: Dual Major on Armor + Level 8
 14
 8
 167772169
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 2
-159
+169
 Incantation
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
 9
 240
@@ -1225,13 +1227,13 @@ K: Dual Major on H/G/S + Level 8
 14
 8
 167772169
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 2
-159
+169
 Incantation
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
 9
 245
@@ -1259,9 +1261,9 @@ K: Dual Major on Armor
 14
 7
 167772169
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 2
 9
 200
@@ -1289,9 +1291,9 @@ K: Dual Major on H/G/S
 14
 7
 167772169
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 2
 9
 250
@@ -1319,49 +1321,61 @@ K: Major on Set Armor
 14
 9
 167772169
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
-9
-200
-28
 8
 1
 265
+9
+230
+28
 16
-0.3
+0.4
 167772163
 16
-0.3
+0.4
 167772166
 16
-0.3
+0.4
 167772165
 16
-0.3
+0.4
 167772164
 3
 6
 K: Major on Set H/G/S
 
-0;1;11;4;9;3;3;1001
+0;1;11;4;9;3;3;5;5;5;5;1001
 16
 289
 218103822
 14
 9
 167772169
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
-9
-200
-28
 8
 1
 265
+9
+230
+28
+16
+0.4
+167772163
+16
+0.4
+167772165
+16
+0.4
+167772163
+16
+0.4
+167772164
 3
 6
 K: Major on Armor + Level 8
@@ -1373,13 +1387,13 @@ K: Major on Armor + Level 8
 14
 7
 167772169
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
-160
+170
 ^Incantation
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
 9
 220
@@ -1403,13 +1417,13 @@ K: Major on H/G/S + Level 8
 14
 7
 167772169
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
-160
+170
 ^Incantation
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
 9
 265
@@ -1433,9 +1447,9 @@ K: Major on Armor (no wield req)
 14
 6
 167772169
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
 9
 220
@@ -1474,53 +1488,12 @@ K: Major on H/G/S (no wield req)
 14
 6
 167772169
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
 9
 265
-28
-8
-0
-158
-8
-7
-176
-16
-0.4
-167772163
-16
-0.4
-167772166
-16
-0.4
-167772165
-16
-0.4
-167772164
-3
-6
-6
-true
-K: Major on Armor (no wield req; missile activation; single slot)
-
-0;1;11;4;1;9;3;2;12;5;5;5;5;1001;9999
-18
-32256
-218103822
-14
-6
-167772169
-33
-Pauldron|Tasset|Greave|Brace
-1
-154
-^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
-1
-9
-240
 28
 8
 0
@@ -1564,9 +1537,9 @@ K: Major on Underwear
 15
 68
 218103822
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
 10
 270
@@ -1589,9 +1562,9 @@ K: Major on Jewelry
 21
 67108864
 218103822
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
 10
 270
@@ -1611,13 +1584,13 @@ K: Major Ward on Jewelry
 21
 67108864
 218103822
-154
+164
 ^Major
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
-160
+170
 ^Major.*Ward
-Bane|Jumping|Deception|Assess|Lockpick|Arcane|Mana Con|Attunement|Fletching|Lockpick|Salvaging|Alchemical|Cooking|Salvaging|Healing|Item Tink
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 1
 10
 260
@@ -3415,7 +3388,7 @@ true
 6
 K: Bright Red Solls for Hans
 
-0;10;7;1;14
+0;10;7;1;14;9999
 0
 3
 2
@@ -3428,9 +3401,11 @@ Sollerets
 0
 10
 0.1
+6
+true
 K: Bright Blue Solls for al Mule
 
-0;10;7;1;14
+0;10;7;1;14;9999
 0
 3
 2
@@ -3443,6 +3418,8 @@ Sollerets
 198
 10
 0.1
+6
+true
 K: Gold Veined Celdon
 
 0;1;7;1;15;1001;9999
