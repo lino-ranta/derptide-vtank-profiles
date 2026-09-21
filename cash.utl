@@ -1,0 +1,750 @@
+UTL
+1
+61
+A RARE
+
+0;1;3;2;1001
+18
+23308
+218103850
+18
+23308
+218103850
+3
+6
+K: Encapsulated Spirit
+
+0;10;1;7;1000
+4
+24
+Encapsulated Spirit
+1
+3
+8
+9
+300
+54
+T:  (rare) Orbs
+
+0;1;1;1001
+88
+Niffis Pearl|Nefane Pearl|Glowing Wisp Heart|Pulsating Wisp Heart|Sickly Wisp Heart
+1
+3
+6
+T: Aetherium Power Core
+
+0;1;1;1001
+48
+Aetherium Power Core|Aetherium-infused Gear
+1
+3
+6
+T: Alternate Currency
+
+0;1;1;1001
+104
+Ancient Mhoire Coin|Colosseum Coin|Dark Tusker Paw|Hero Token|Small Olthoi Venom Sac|Spectral Ingot
+1
+3
+6
+T: Ancient Trinkets
+
+0;1;1;7;1001
+55
+Ancient Falatacot Trinket|Ancient Empyrean Trinket
+1
+4
+11
+3
+6
+T: Armoredillo Trophies
+
+0;1;1;12;1001
+29
+Armoredillo (Hide|Spine)
+1
+14
+0
+218103822
+3
+6
+T: Blighted Mana Crystal
+
+0;10;7;1
+20
+3
+8
+26
+Blighted Mana Crystal
+1
+T: Captain's Resonator
+
+0;10;1
+1
+59
+Raider Captain's Resonator|Forager Captain's Resonator
+1
+T: Clay Figurine
+
+0;10;1;1001
+1
+18
+Clay Figurine
+1
+3
+1
+T: Coalesced Mana
+
+0;1;1;1003;1001;9999
+19
+Coalesced Mana
+1
+4
+50
+3
+6
+6
+true
+T: Crystal Trophies
+
+0;1;1;1001
+59
+Cracked Shard|Tiny Shard|Small Shard|Crystalline Shard
+1
+3
+6
+T: Decaying Zombie Brain
+
+0;10;1
+1
+26
+Decaying Zombie Brain
+1
+T: DI Trophies
+
+0;1;1;1001
+258
+Degenerate Shadow Essence|Depraved Shadow Essence|Mukkir Biaka Eye|Mukkir Hellion Eye|Fouled Remoran Fin|Dark Remoran Fin|Glissnal Sleech Shell|Ehlyis Sleech Shell|Sodden Ruschk Arm|Shambling Ruschk Arm|Black Coral Golem Chunk|Blighted Coral Golem Chunk
+1
+3
+6
+T: Dire Champion Token
+
+0;1;1;1001
+24
+Dire Champion Token
+1
+3
+6
+T: Eater Trophies (Hi Burden)
+
+0;1;1;1001;9999
+75
+Viamontian Torso|Aluvian Leg|Gharu.ndim Arm|Half-Digested Virindi Mask
+1
+3
+6
+6
+true
+T: Eater Trophies (Low Burden)
+
+0;1;1;1001
+27
+Penguin Wing|Sho Brain
+1
+3
+6
+T: Enchanted Bone Fragment
+
+0;1;1;1001
+28
+Enchanted Bone Fragment
+1
+3
+6
+T: Golem Trophies
+
+0;1;1;1001
+18
+Diamond Heart
+1
+3
+6
+T: GromnieTrophies
+
+0;1;1;7;1001
+18
+Gromnie Tooth
+1
+3
+8
+3
+6
+T: GY Trophies
+
+0;1;1;1001
+78
+(Pyre Shroud)|(Ornate Bone Key)|( of Hands$)|( of Eyes$)|(Jester's Token)
+1
+3
+6
+T: Healing Kit
+
+0;10;7;1;3;1000;1001
+2
+4
+29
+25
+Peerless Healing Kit
+1
+8
+26
+92
+9
+150
+21
+4
+12
+T: Hides and Robes
+
+0;1;1;1001
+147
+Splinter of Wood|Hoary Mattekar Hide|Plaguefang's Hide|Slasher Reedshark Hide|Reaper Reedshark Hide|Canescent Mattekar Pelt|Robe of the Tundra
+1
+3
+6
+T: Items for Assault Orb
+
+0;10;1
+0
+54
+Reinforced Banner Haft|Falcon Banner|Falcon Crest
+1
+T: Level 4+ Aetheria
+
+0;1;1;13;13;13;1001
+13
+Aetheria
+1
+18
+27700
+218103849
+18
+27701
+218103849
+18
+27702
+218103849
+3
+6
+T: Level 8 Comps
+
+0;1;1;1001
+40
+^Glyph of|^Quill of | Ink$ |^Ink of
+1
+3
+6
+T: Little Green Seeds
+
+0;1;1;1001;9999
+23
+Little Green Seeds
+1
+3
+6
+6
+true
+T: Mana Forge Key
+
+0;1;1;1001
+19
+Mana Forge Key
+1
+3
+6
+T: Mana Shards
+
+0;1;1;1001
+24
+Pristine Mana Shard
+1
+3
+6
+T: Moarsmuck
+
+0;1;1;1001
+14
+Moarsmuck
+1
+3
+6
+T: Motes
+
+0;1;1;7;1001
+68
+Pyreal Mote|Pyreal Sliver|Pyreal Nugget|Pyreal Bar|Pyreal Ingot
+1
+3
+8
+3
+6
+T: NinjaTrophies
+
+0;1;1;7;1001;9999
+30
+Golden Shuriken of Tanada
+1
+3
+8
+3
+6
+6
+true
+T: Olthoi Claw
+
+0;1;7;1;1003;1001
+3
+8
+16
+Olthoi Claw
+1
+4
+80
+3
+6
+T: Olthoi Trophies
+
+0;1;1;7;1003;1001
+91
+Olthoi Ripper Spine|Olthoi Slasher Carapace|Olthoi Slayer Carapace|Olthoi Larvae Steak
+1
+3
+8
+5
+274
+3
+6
+T: Peas
+
+0;1;7;3;1001
+4
+12
+11
+12000
+19
+3
+6
+T: Peerless Lockpick
+
+0;10;1;1000
+4
+22
+Peerless Lockpick
+1
+9
+150
+23
+T: Pyre Shroud
+
+0;10;1
+40
+16
+Pyre Shroud
+1
+T: Pyre Skeleton Jaw
+
+0;10;1
+8
+22
+Pyre Skeleton Jaw
+1
+T: Quest Items
+
+0;10;1
+1
+60
+Coda|Tattered Virindi Cloak|Forager Captain's Resonator
+1
+T: Red Aetheria
+
+0;1;1;13;13;1001;9999
+13
+Aetheria
+1
+18
+27658
+218103809
+18
+27660
+218103809
+3
+6
+6
+true
+T: Red and Gold Letter
+
+0;10;1;1001
+10
+41
+Scarlet Red Letter|Lucky Gold Letter
+1
+3
+4
+T: Shadow Trophies
+
+0;1;1;1001
+30
+Dark (Speck|Sliver|Shard)
+1
+3
+6
+T: Siraluun Claw
+
+0;1;1;1001
+18
+Siraluun Claw
+1
+3
+6
+T: Sturdy Iron Key
+
+0;1;1;1001
+20
+Sturdy Iron Key
+1
+3
+6
+T: Sturdy Steel Key
+
+0;1;1;1001
+21
+Sturdy Steel Key
+1
+3
+6
+T: Tessera
+
+0;1;1;1001
+12
+Tessera
+1
+3
+6
+T: Ulgrim's Scroll
+
+0;1;1;1001
+20
+Ulgrim's Scroll
+1
+3
+6
+T: Virindi Singularity Key
+
+0;1;1;1004;1001
+28
+Virindi Singularity Key
+1
+14
+23
+150
+999
+3
+6
+T: Vissidal Trophies
+
+0;1;1;1;1001
+11
+^Gold 
+1
+69
+Shallows Shredder Fin|Moarsman Tooth|Niffis Tentacle|Remoran Egg
+1
+3
+6
+T: VoD Keys
+
+0;1;1;1001
+38
+Mangled Dark Key|Twisted Dark Key
+1
+3
+6
+T: Wasp Wing
+
+0;1;7;1;1003;1001
+3
+8
+15
+ Wasp Wing
+1
+4
+50
+3
+6
+K: Dual Epic on Set H/G/S
+
+0;1;11;4;9;3;3;5;5;5;5;1;1;1001;2
+16
+289
+218103822
+14
+7
+167772169
+172
+^(Epic|Legend)
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
+2
+9
+240
+28
+8
+1
+265
+16
+0.4
+167772163
+16
+0.4
+167772166
+16
+0.4
+167772165
+16
+0.4
+167772164
+23
+^((?!Covenant).)*$
+1
+21
+^((?!Olthoi).)*$
+1
+3
+6
+10
+325
+109
+K: Dual Epic on Underwear
+
+0;1;7;11;9;2;1001
+3
+3
+16
+222
+218103822
+172
+^(Epic|Legend)
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
+2
+10
+365
+109
+3
+6
+K: Dual Epic on Jewelry
+
+0;1;7;9;2;1001
+3
+4
+172
+^(Epic|Legend)
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
+2
+10
+365
+109
+3
+6
+T: Ancient Key (Healers Heart)
+
+0;10;7;1;12;1;1
+1
+4
+13
+16
+Ancient Key
+1
+17
+7524
+218103809
+31
+All my secrets lie within.
+7
+14
+Lady Adja
+8
+S: Granite
+
+0;2;2;3;5;1001
+9
+67
+131
+9
+67
+131
+14
+8
+167772169
+4
+12
+S: Mahogany
+
+0;2;2;3;5;1001
+9
+74
+131
+9
+74
+131
+14
+8
+167772169
+4
+12
+S: Bronze for Sale
+
+0;2;2;3;3;5;1001;9999
+9
+58
+131
+9
+58
+131
+10
+5000
+19
+14
+4
+167772169
+4
+32
+6
+true
+S: Gold for Sale
+
+0;2;2;3;3;5;1001;9999
+9
+60
+131
+9
+60
+131
+10
+5000
+19
+14
+4
+167772169
+4
+32
+6
+true
+S: Leather for Sale
+
+0;2;2;3;3;5;1001;9999
+9
+52
+131
+9
+52
+131
+10
+5000
+19
+14
+4
+167772169
+4
+32
+6
+true
+S: Silver for Sale
+
+0;2;2;3;3;5;1001;9999
+9
+63
+131
+9
+63
+131
+10
+5000
+19
+14
+4
+167772169
+4
+32
+6
+true
+SalvageCombine
+375
+1
+1-9,10
+32
+10
+1-10
+14
+1-10
+16
+1-10
+17
+1-10
+18
+1-10
+19
+1-10
+22
+1-10
+25
+1-10
+29
+1-10
+30
+1-10
+36
+1-10
+37
+1-10
+41
+1-10
+47
+1-10
+35
+1-10
+27
+1-10
+26
+1-10
+21
+1-10
+15
+1-10
+13
+1-10
+50
+1-10
+49
+1-10
+34
+1-10
+52
+1-10
+51
+1-10
+63
+1-10
+57
+1-7,8,9,10
+67
+1-7,8,9,10
+64
+1-7,8,9,10
+74
+1-7,8,9,10
+23
+1-7,8,9,10
+8
+1-6,7,8,9,10
+0
