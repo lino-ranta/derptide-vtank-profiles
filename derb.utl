@@ -648,12 +648,14 @@ Aetheria
 6
 T: Level 8 Comps
 
-0;1;1;1001
+0;1;1;1001;9999
 40
 ^Glyph of|^Quill of | Ink$ |^Ink of
 1
 3
 6
+6
+true
 T: Little Green Seeds
 
 0;1;1;1001;9999
@@ -914,7 +916,7 @@ K: Cloak (90+)
 true
 K: Covenant (MagicD) w/ Imp7 and 3+ Banes
 
-0;1;7;4;1;9;0;3;12;13;1001;9999
+0;1;7;4;1;9;0;3;12;13;1001
 3
 2
 14
@@ -940,8 +942,6 @@ Brogard|Incantation of Impenetrability
 176
 3
 6
-6
-true
 K: Covenant (Melee) w/ Imp7 and 3+ Banes
 
 0;1;7;4;1;9;0;3;12;13;1001
@@ -1313,60 +1313,25 @@ Odif|Battlemage|Topheron|Nuhmudira
 6
 6
 true
-K: Epic on Armor
+K: Dual Epic on Armor
 
-0;1;11;4;9;3;5;5;5;5;1;1;1001;2;9999
+0;1;11;4;1;1;9;3;5;5;5;5;2;2;1001
 18
 32256
 218103822
 14
 7
 167772169
-195
-^(Epic|Legend)
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
-1
-9
-240
-28
-16
-0.4
-167772163
-16
-0.4
-167772166
-16
-0.4
-167772165
-16
-0.4
-167772164
 23
 ^((?!Covenant).)*$
 1
 22
 ^((?!Olthoit).)*$
 1
-3
-6
-10
-350
-109
-6
-true
-K: Epic on H/G/S
-
-0;1;11;4;9;3;5;5;5;5;1;1;1001;9999
-16
-289
-218103822
-14
-7
-167772169
 195
 ^(Epic|Legend)
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
-1
+2
 9
 240
 28
@@ -1382,12 +1347,54 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|
 16
 0.4
 167772164
+10
+350
+109
+10
+250
+160
+3
+6
+K: Dual Epic on H/G/S
+
+0;1;11;4;1;1;9;3;5;5;5;5;2;2;1001;9999
+16
+289
+218103822
+14
+7
+167772169
 23
 ^((?!Covenant).)*$
 1
 21
 ^((?!Olthoi).)*$
 1
+195
+^(Epic|Legend)
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
+2
+9
+240
+28
+16
+0.4
+167772163
+16
+0.4
+167772166
+16
+0.4
+167772165
+16
+0.4
+167772164
+10
+350
+109
+10
+250
+160
 3
 6
 6
@@ -1507,9 +1514,9 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|
 109
 3
 6
-K: Dual Major on Armor
+K: Dual Major on Armor (no wield)
 
-0;1;11;4;1;1;9;3;5;5;5;5;2;1001;9999
+0;1;11;4;1;1;9;3;5;5;5;5;2;2;1001;9999
 18
 32256
 218103822
@@ -1544,19 +1551,28 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|
 10
 275
 109
+8
+0
+160
 3
 6
 6
 true
-K: Dual Major on H/G/S
+K: Dual Major on H/G/S (no wield)
 
-0;1;11;4;9;3;5;5;5;5;1;1;1001;2;9999
+0;1;11;4;1;1;9;3;5;5;5;5;2;2;1001
 16
 289
 218103822
 14
 7
 167772169
+23
+^((?!Covenant).)*$
+1
+21
+^((?!Olthoi).)*$
+1
 187
 ^Major
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
@@ -1576,6 +1592,23 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|
 16
 0.4
 167772164
+10
+275
+109
+8
+0
+160
+3
+6
+K: Major on S (no wield)
+
+0;1;12;4;1;1;1001;9;3;5;5;5;5;2;2;1001
+16
+256
+218103822
+14
+7
+167772169
 23
 ^((?!Covenant).)*$
 1
@@ -1584,11 +1617,33 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|
 1
 3
 6
+187
+^Major
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
+2
+9
+240
+28
+16
+0.4
+167772163
+16
+0.4
+167772166
+16
+0.4
+167772165
+16
+0.4
+167772165
 10
 275
 109
+8
+0
+160
+3
 6
-true
 K: FW: Dagger 400 wield
 
 0;1;7;4;1;3;4;3;2;5;5;12;1001
@@ -1693,7 +1748,7 @@ Spear|Yari
 6
 K: FW: Spear 420 wield
 
-0;1;7;4;1;3;4;3;2;5;5;3;1001;9999
+0;1;7;4;1;3;4;3;2;5;5;3;1001
 3
 1
 14
@@ -1705,8 +1760,8 @@ Spear|Yari
 15
 52
 218103842
-14
-0
+17
+0.68
 167772171
 9
 44
@@ -1725,8 +1780,6 @@ Spear|Yari
 160
 3
 6
-6
-true
 K: Gaunts, Solls, Helms (Gold)
 
 0;1;11;4;1;1;1;14;1001;3;9999
@@ -3023,7 +3076,7 @@ S: Brass
 57
 131
 14
-8
+6
 167772169
 4
 12
@@ -3568,18 +3621,6 @@ S: Silver for Sale
 32
 6
 true
-K: Haebrean Armor for LR
-
-0;10;7;1;1
-1
-3
-2
-13
-Haebrean
-1
-66
-Greaves|Tassets|Girth|Breastplate|Bracers|Gauntlets|Vambraces
-1
 SalvageCombine
 375
 1
