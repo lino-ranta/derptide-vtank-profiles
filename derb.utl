@@ -1,6 +1,6 @@
 UTL
 1
-180
+181
 A RARE
 
 0;1;3;2;1001
@@ -1487,11 +1487,20 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|
 true
 K: Dual Epic on Underwear
 
-0;1;7;11;9;2;1001
+0;1;7;11;13;13;13;9;2;1001;13
 3
 3
 16
 222
+218103822
+14
+2
+218103822
+15
+14
+218103822
+15
+68
 218103822
 195
 ^(Epic|Legend)
@@ -1502,6 +1511,9 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|
 109
 3
 6
+14
+6
+218103822
 K: Dual Epic on Jewelry
 
 0;1;7;9;2;1001
@@ -2410,7 +2422,7 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|
 true
 K: Major on Underwear
 
-0;1;7;11;2;13;13;13;9;2;13;1001;9999
+0;1;7;11;2;13;13;13;9;2;13;1001;13
 3
 3
 16
@@ -2440,8 +2452,9 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|
 176
 3
 6
+14
 6
-true
+218103822
 K: Major Ward on Jewelry
 
 0;1;7;2;13;9;9;2;1001;9999
@@ -2742,7 +2755,7 @@ Bow$
 6
 K: W: TW 360 wield
 
-0;1;7;1;4;1;5;3;12;5;1001;9999
+0;1;7;1;4;1;5;3;12;5;1001
 3
 9
 20
@@ -2758,18 +2771,16 @@ Atlal|Slingshot
 2.47
 167772174
 9
-12
+15
 204
 10
 360
 160
 10
-1.14
+1.15
 29
 3
 6
-6
-true
 K: W: TW 375 wield
 
 0;1;7;1;4;1;5;3;3;5;1001
@@ -2788,13 +2799,13 @@ Atlal|Slingshot
 2.47
 167772174
 9
-13
+16
 204
 10
 375
 160
 10
-1.15
+1.18
 29
 3
 6
@@ -2905,7 +2916,7 @@ K: Wand 355 Wield
 7
 167772169
 10
-1.15
+1.18
 29
 11
 0.07
@@ -2913,8 +2924,8 @@ K: Wand 355 Wield
 10
 355
 160
-10
-1.1
+11
+1.12
 152
 3
 6
@@ -3619,6 +3630,21 @@ S: Silver for Sale
 32
 6
 true
+K: Yoroi Bracers for Bryndis
+
+0;10;7;1;1;2
+0
+3
+2
+10
+Yoroi
+1
+11
+Bracer
+1
+8
+0
+160
 SalvageCombine
 375
 1
