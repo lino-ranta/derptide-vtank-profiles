@@ -1,6 +1,6 @@
 UTL
 1
-64
+65
 A RARE
 
 0;1;3;2;1001
@@ -221,6 +221,18 @@ T: Items for Assault Orb
 54
 Reinforced Banner Haft|Falcon Banner|Falcon Crest
 1
+T: Items for Assault Orb
+
+0;10;1;1;1001
+0
+11
+ Feed$
+1
+25
+Grower|Layer|Starter
+1
+3
+6
 T: Level 5+ Aetheria
 
 0;1;1;13;13;13;13;1001
@@ -497,7 +509,7 @@ K: Dual Epic on Set H/G/S
 14
 7
 167772169
-195
+208
 ^(Epic|Legend)
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dirty|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint|Summon
 2
@@ -538,7 +550,7 @@ K: Dual Epic on Underwear
 16
 222
 218103822
-195
+208
 ^(Epic|Legend)
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dirty|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint|Summon
 2
@@ -552,7 +564,7 @@ K: Dual Epic on Jewelry
 0;1;7;9;2;1001
 3
 4
-195
+208
 ^(Epic|Legend)
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dirty|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint|Summon
 2
