@@ -1,6 +1,6 @@
 UTL
 1
-65
+64
 A RARE
 
 0;1;3;2;1001
@@ -221,10 +221,9 @@ T: Items for Assault Orb
 54
 Reinforced Banner Haft|Falcon Banner|Falcon Crest
 1
-T: Items for Assault Orb
+T: KFC Trophies
 
-0;10;1;1;1001
-0
+0;1;1;1;1001
 11
  Feed$
 1
@@ -502,19 +501,28 @@ Lady Adja
 8
 K: Dual Epic on Set H/G/S
 
-0;1;11;4;9;3;3;5;5;5;5;1;1;1001;2
+0;1;11;4;1;1;2;9;3;3;5;5;5;5;1001
 16
 289
 218103822
 14
 7
 167772169
+23
+^((?!Covenant).)*$
+1
+21
+^((?!Olthoi).)*$
+1
+10
+325
+109
 208
 ^(Epic|Legend)
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dirty|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint|Summon
 2
 9
-240
+275
 28
 8
 1
@@ -531,34 +539,41 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dirty|Fealty|Fletching|He
 16
 0.4
 167772164
-23
-^((?!Covenant).)*$
-1
-21
-^((?!Olthoi).)*$
-1
 3
 6
-10
-325
-109
-K: Dual Epic on Underwear
+K: Dual Epic (1 Attr)  on Underwear
 
-0;1;7;11;9;2;1001
+0;1;7;11;13;13;13;9;9;2;1001;13
 3
 3
 16
 222
 218103822
-208
+14
+2
+218103822
+15
+14
+218103822
+15
+68
+218103822
+250
+^(Epic|Legend) (Strength|Endurance|Coordination|Quickness|Focus|Self)
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
+1
+195
 ^(Epic|Legend)
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dirty|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint|Summon
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
 2
 10
 365
 109
 3
 6
+14
+6
+218103822
 K: Dual Epic on Jewelry
 
 0;1;7;9;2;1001
@@ -609,23 +624,9 @@ Staff|Orb
 29
 3
 6
-S: Brass
-
-0;2;2;3;5;1001
-9
-57
-131
-9
-57
-131
-14
-7
-167772169
-4
-12
 S: Granite
 
-0;2;2;3;5;1001
+0;2;2;3;5;1001;9999
 9
 67
 131
@@ -637,9 +638,11 @@ S: Granite
 167772169
 4
 12
+6
+true
 S: Mahogany
 
-0;2;2;3;5;1001
+0;2;2;3;5;1001;9999
 9
 74
 131
@@ -651,6 +654,8 @@ S: Mahogany
 167772169
 4
 12
+6
+true
 S: Steel
 
 0;2;2;3;5;1001
