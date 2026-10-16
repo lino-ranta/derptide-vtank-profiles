@@ -1,6 +1,6 @@
 UTL
 1
-161
+163
 A RARE
 
 0;1;3;2;1001
@@ -292,7 +292,7 @@ Grower|Layer|Starter
 6
 6
 true
-T: Level 5+ Aetheria
+K: Level 5+ Aetheria
 
 0;1;1;13;13;13;13;1001
 13
@@ -326,16 +326,32 @@ K: Level 5+ Cloa
 160
 4
 12
-T: Level 8 Comps
+T: Level 8 Glyphs
 
 0;1;1;1001;9999
-40
-^Glyph of|^Quill of | Ink$ |^Ink of
+14
+^Glyph of
 1
 3
 6
 6
 true
+T: Level 8 Inks
+
+0;1;1;1001
+18
+Ink$ |^Ink of
+1
+3
+6
+T: Level 8 Quills
+
+0;1;1;1001
+15
+^Quill of 
+1
+3
+6
 T: Little Green Seeds
 
 0;1;1;1001;9999
@@ -1147,7 +1163,7 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|
 218103822
 K: Dual Epic on Underwear
 
-0;1;7;11;13;13;13;9;2;1001;13
+0;1;7;11;13;13;13;9;2;1001;13;9999
 3
 3
 16
@@ -1174,6 +1190,8 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|
 14
 6
 218103822
+6
+true
 K: Dual Epic on Jewelry
 
 0;1;7;9;2;1001
@@ -2691,8 +2709,8 @@ S: Iron
 9
 61
 131
-14
-7
+15
+10
 167772169
 4
 12
@@ -2751,7 +2769,7 @@ S: Mahogany
 74
 131
 14
-8
+9
 167772169
 4
 12
@@ -2905,7 +2923,7 @@ S: Steel
 64
 131
 14
-7
+9
 167772169
 4
 12
@@ -3095,7 +3113,7 @@ S: Silver for Sale
 true
 K: Haebrean Sleeves for PaG
 
-0;10;7;1;1
+0;10;7;1;1;9999
 2
 3
 2
@@ -3105,13 +3123,15 @@ Haebrean
 12
 Sleeves
 1
-K: Orange Veined Celdon BP
+6
+true
+K: Orange Veined Celdon
 
 0;1;7;1;15;1001
 3
 2
-23
-Celdon Breastplate
+11
+Celdon
 1
 38
 215
@@ -3120,8 +3140,8 @@ Celdon Breastplate
 10
 0.1
 Celdon (Veins)
-3
-6
+4
+12
 K: Violet trimmed Amuli Legs
 
 0;1;7;1;15;1001
