@@ -26,7 +26,7 @@ Encapsulated Spirit
 54
 K: Wasp Essence (100)
 
-0;10;1;7;1000;1003;12
+0;10;1;7;1000;1003;12;9999
 1
 17
 Wasp Essence
@@ -41,9 +41,11 @@ Wasp Essence
 10
 400
 367
+6
+true
 K: Wasp Essence (125)
 
-0;10;1;7;1000;1003;12
+0;10;1;7;1000;1003;12;9999
 1
 17
 Wasp Essence
@@ -58,9 +60,11 @@ Wasp Essence
 10
 430
 367
+6
+true
 K: Wasp Essence (150)
 
-0;10;1;7;1000;12
+0;10;1;7;1000;12;9999
 1
 17
 Wasp Essence
@@ -73,9 +77,11 @@ Wasp Essence
 10
 475
 367
+6
+true
 K: Wasp Essence (180)
 
-0;10;1;7;1000;12
+0;10;1;7;1000;12;9999
 1
 17
 Wasp Essence
@@ -88,9 +94,11 @@ Wasp Essence
 10
 530
 367
+6
+true
 K: Wasp Essence (200)
 
-0;10;1;7;1000;12
+0;10;1;7;1000;12;9999
 1
 18
 Swarm Essence
@@ -103,6 +111,8 @@ Swarm Essence
 10
 570
 367
+6
+true
 K: Child Essence (125)
 
 0;10;1;7;1000;1003;12
@@ -697,7 +707,7 @@ K: Covenant (MagicD) w/ Imp7 and 3+ Banes
 3
 2
 14
-7
+8
 167772169
 20
 Covenant|Olthoi
@@ -705,11 +715,11 @@ Covenant|Olthoi
 11
 Bane
 
-3
+4
 40
 Brogard|Incantation of Impenetrability
 9
-480
+500
 28
 9
 15
@@ -719,13 +729,13 @@ Brogard|Incantation of Impenetrability
 176
 3
 6
-K: Covenant (Melee) w/ Imp7 and 3+ Banes
+K: Covenant (Melee) w/ Imp7 and 4+ Banes
 
 0;1;7;4;1;9;0;3;12;13;1001
 3
 2
 14
-7
+8
 167772169
 20
 Covenant|Olthoi
@@ -733,11 +743,11 @@ Covenant|Olthoi
 11
 Bane
 
-3
+4
 40
 Brogard|Incantation of Impenetrability
 9
-475
+500
 28
 8
 6
@@ -753,7 +763,7 @@ K: Covenant (MissileD) w/ Imp7 and 4+ Banes
 3
 2
 14
-7
+8
 167772169
 20
 Covenant|Olthoi
@@ -765,7 +775,7 @@ Bane
 40
 Brogard|Incantation of Impenetrability
 9
-460
+500
 28
 8
 7
