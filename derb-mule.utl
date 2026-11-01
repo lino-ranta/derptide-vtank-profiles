@@ -1,6 +1,6 @@
 UTL
 1
-173
+175
 A RARE
 
 0;1;3;2;1001
@@ -15,7 +15,7 @@ A RARE
 K: Encapsulated Spirit
 
 0;10;1;7;1000
-4
+10
 24
 Encapsulated Spirit
 1
@@ -265,6 +265,14 @@ Cracked Shard|Tiny Shard|Small Shard|Crystalline Shard|Glimmering Gem|Crystal Fr
 1
 3
 6
+T: TouTou Trophies
+
+0;1;1;1001
+20
+Panumbral Shard
+1
+3
+6
 T: Decaying Zombie Brain
 
 0;10;1
@@ -441,20 +449,24 @@ T: Level 8 Glyphs
 false
 T: Level 8 Inks
 
-0;1;1;1001
+0;1;1;1001;9999
 18
 Ink$ |^Ink of
 1
 3
 6
+6
+false
 T: Level 8 Quills
 
-0;1;1;1001
+0;1;1;1001;9999
 15
 ^Quill of 
 1
 3
 6
+6
+false
 T: Little Green Seeds
 
 0;1;1;1001;9999
@@ -1159,9 +1171,27 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|
 218103822
 6
 false
+K: Legendary + Epic on Jewelry
+
+0;1;7;9;9;2;1001
+3
+4
+190
+Legendary
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
+1
+195
+^(Epic|Legend)
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Sneak|Sprint
+2
+10
+360
+109
+3
+6
 K: Dual Epic on Jewelry
 
-0;1;7;9;2;1001
+0;1;7;9;2;1001;9999
 3
 4
 195
@@ -1173,6 +1203,8 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Fealty|Fletching|Healing|
 109
 3
 6
+6
+false
 K: Dual Major on Armor (no wield)
 
 0;1;11;4;1;1;9;3;5;5;5;5;2;2;1001;9999
@@ -2116,7 +2148,7 @@ Hammer
 400
 160
 15
-64
+66
 218103842
 17
 0.93
@@ -2153,7 +2185,7 @@ Hammer
 420
 160
 15
-66
+67
 218103842
 17
 0.93
@@ -2428,7 +2460,7 @@ Bow$
 2.4
 167772174
 9
-18
+19
 204
 10
 375
@@ -2523,7 +2555,7 @@ Crossbow$
 false
 K: W: XBow 375 wield
 
-0;1;7;1;4;5;5;3;12;1001;9999
+0;1;7;1;4;5;5;3;12;1001
 3
 9
 14
@@ -2533,21 +2565,19 @@ Crossbow$
 7
 167772169
 10
-1.16
+1.15
 29
 17
 2.47
 167772174
 9
-14
+19
 204
 10
 375
 160
 3
 6
-6
-false
 K: Wand 0 Wield
 
 0;1;7;4;5;2;5;1;1001
@@ -3247,7 +3277,7 @@ S: Wool
 32
 S: Yellow Topaz
 
-0;2;2;3;5;1001
+0;2;2;3;5;1001;9999
 9
 49
 131
@@ -3259,6 +3289,8 @@ S: Yellow Topaz
 167772169
 4
 32
+6
+false
 S: Zircon
 
 0;2;2;3;5;1001;9999
@@ -3386,7 +3418,7 @@ Celdon (Veins)
 false
 X: Violet trimmed Amuli Legs
 
-0;1;7;1;15;1001
+0;1;7;1;15;1001;9999
 3
 2
 14
@@ -3401,9 +3433,11 @@ Amuli Leg
 Amuli Legs (Trim)
 3
 6
+6
+false
 X: Violet trimmed Amuli Coat
 
-0;1;7;1;15;1001
+0;1;7;1;15;1001;9999
 3
 2
 15
@@ -3418,6 +3452,8 @@ Amuli Coat
 Amuli Coat (Arms/Trim)
 3
 6
+6
+false
 SalvageCombine
 375
 1
