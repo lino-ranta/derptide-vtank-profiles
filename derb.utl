@@ -1,6 +1,6 @@
 UTL
 1
-175
+185
 A RARE
 
 0;1;3;2;1001
@@ -132,8 +132,8 @@ Child Essence
 367
 K: Child Essence (150)
 
-0;10;1;7;1000;12
-1
+0;10;1;7;1000;12;3;3;3
+2
 18
 Child Essence
 1
@@ -145,10 +145,19 @@ Child Essence
 10
 475
 367
+8
+5
+374
+8
+5
+372
+8
+5
+371
 K: Child Essence (180)
 
-0;10;1;7;1000;12
-1
+0;10;1;7;1000;12;3;3;3;3;3
+2
 18
 Child Essence
 1
@@ -160,9 +169,24 @@ Child Essence
 10
 530
 367
+8
+5
+374
+9
+10
+375
+8
+5
+372
+9
+10
+370
+9
+10
+371
 K: Knight Essence (200)
 
-0;10;1;7;1000;12
+0;10;1;7;1000;12;3;3;3;3;3
 1
 18
 Child Essence
@@ -175,6 +199,35 @@ Child Essence
 10
 570
 367
+9
+10
+375
+9
+10
+372
+9
+10
+373
+9
+10
+370
+9
+10
+371
+T: DERPCOIN!
+
+0;1;1
+13
+Derpcoin
+1
+T: Alternate Currency
+
+0;1;1;1001
+139
+Ancient Mhoire Coin|Colosseum Coin|Dark Tusker Paw|Hero Token|Small Olthoi Venom Sac|Spectral Ingot|A'nekshay Token|Ornate Gear Marker
+1
+3
+6
 T:  (rare) Orbs
 
 0;1;1;1001
@@ -188,14 +241,6 @@ T: Aetherium Power Core
 0;1;1;1001
 48
 Aetherium Power Core|Aetherium-infused Gear
-1
-3
-6
-T: Alternate Currency
-
-0;1;1;1001
-104
-Ancient Mhoire Coin|Colosseum Coin|Dark Tusker Paw|Hero Token|Small Olthoi Venom Sac|Spectral Ingot
 1
 3
 6
@@ -324,14 +369,44 @@ Enchanted Bone Fragment
 1
 3
 6
-T: Golem Trophies
+T: Diamond Heart
+
+0;10;1;1001
+60
+18
+Diamond Heart
+1
+4
+18
+T: Diamond Shield
 
 0;1;1;1001
-33
-Diamond Heart|Diamond Powder
+19
+Diamond Shield
 1
 3
 6
+T: Foolproof
+
+0;1;1;12;12;12
+14
+Foolproof
+1
+6
+5
+5
+9
+10
+170
+10
+100
+105
+T: Gem of Knowledge
+
+0;1;1
+21
+Gem of Knowledge
+1
 T: Gromnie Trophies
 
 0;1;1;7;1001
@@ -423,18 +498,35 @@ Aetheria
 218103849
 3
 6
-K: Level 5+ Cloa
+K: Level 4 Cloak with Rating
 
-0;10;7;12;3;1001
+0;10;7;12;3;3;1001
 1
 3
 3
 22
 134217728
 218103822
+18
+27703
+218103849
 10
-150
+180
 160
+4
+12
+K: Level 5 Cloak
+
+0;10;7;12;3;1001
+0
+3
+3
+22
+134217728
+218103822
+18
+27704
+218103849
 4
 12
 T: Level 8 Glyphs
@@ -588,6 +680,13 @@ T: Quest Items
 60
 Coda|Tattered Virindi Cloak|Forager Captain's Resonator
 1
+T: Snowman House Deco
+
+0;10;1
+2
+53
+(Magic Iceball)|(Poofy Snowball)|(Strange Stick)
+1
 T: Red and Gold Letter
 
 0;10;1;1001
@@ -615,12 +714,14 @@ Siraluun Claw
 6
 T: Sturdy Iron Key
 
-0;1;1;1001
+0;1;1;1001;9999
 20
 Sturdy Iron Key
 1
 3
 6
+6
+true
 T: Sturdy Steel Key
 
 0;1;1;1001;9999
@@ -890,51 +991,6 @@ Brogard|Incantation of Impenetrability
 6
 6
 true
-K: Dual 7/8 Clothing
-
-0;1;11;2;9;3;2;1001;9999
-16
-222
-218103822
-11
-20000
-19
-61
-Blessing|Incantation
-Odif|Battlemage|Topheron|Nuhmudira
-2
-11
-1000
-108
-10
-250
-109
-3
-6
-6
-true
-K: Dual 7/8 Jewelry
-
-0;1;7;2;9;3;2;1001;9999
-3
-4
-11
-20000
-19
-61
-Blessing|Incantation
-Odif|Battlemage|Topheron|Nuhmudira
-2
-11
-1000
-108
-10
-250
-109
-3
-6
-6
-true
 K: Dual Epic on Armor
 
 0;1;11;4;1;1;9;3;5;5;5;5;2;2;1001
@@ -950,7 +1006,7 @@ K: Dual Epic on Armor
 22
 ^((?!Olthoit).)*$
 1
-195
+217
 ^(Epic|Legend)
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 2
@@ -992,7 +1048,7 @@ K: Dual Epic on H/G/S
 21
 ^((?!Olthoi).)*$
 1
-195
+217
 ^(Epic|Legend)
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 2
@@ -1028,7 +1084,7 @@ K: Epic on Set Armor
 14
 7
 167772169
-195
+217
 ^(Epic|Legend)
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 1
@@ -1072,7 +1128,7 @@ K: Epic on Set H/G/S
 14
 7
 167772169
-195
+217
 ^(Epic|Legend)
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 1
@@ -1107,7 +1163,7 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Hea
 109
 6
 true
-K: Dual Epic (1 Attr)  on Underwear
+K: Dual Epic (1 Attr) Clothing
 
 0;1;7;11;13;13;13;9;9;2;1001;13
 3
@@ -1124,11 +1180,11 @@ K: Dual Epic (1 Attr)  on Underwear
 15
 68
 218103822
-250
+272
 ^(Epic|Legend) (Strength|Endurance|Coordination|Quickness|Focus|Self)
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 1
-195
+217
 ^(Epic|Legend)
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 2
@@ -1140,7 +1196,7 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Hea
 14
 6
 218103822
-K: Dual Epic on Underwear
+K: Dual Epic Clothing
 
 0;1;7;11;13;13;13;9;2;1001;13;9999
 3
@@ -1157,7 +1213,7 @@ K: Dual Epic on Underwear
 15
 68
 218103822
-195
+217
 ^(Epic|Legend)
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 2
@@ -1171,19 +1227,56 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Hea
 218103822
 6
 true
+K: Dual 7/8 Clothing
+
+0;1;11;2;9;3;2;1001;9999
+16
+222
+218103822
+11
+20000
+19
+61
+Blessing|Incantation
+Odif|Battlemage|Topheron|Nuhmudira
+2
+11
+1000
+108
+10
+250
+109
+3
+6
+6
+true
 K: Legendary + Epic on Jewelry
 
 0;1;7;9;9;2;1001
 3
 4
-190
+212
 Legendary
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 1
-195
+217
 ^(Epic|Legend)
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 2
+10
+360
+109
+3
+6
+K: Triple Epic on Jewelry
+
+0;1;7;9;2;1001
+3
+4
+217
+^(Epic|Legend)
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+3
 10
 360
 109
@@ -1194,12 +1287,34 @@ K: Dual Epic on Jewelry
 0;1;7;9;2;1001;9999
 3
 4
-195
+217
 ^(Epic|Legend)
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 2
 10
 360
+109
+3
+6
+6
+true
+K: Dual 7/8 Jewelry
+
+0;1;7;2;9;3;2;1001;9999
+3
+4
+11
+20000
+19
+61
+Blessing|Incantation
+Odif|Battlemage|Topheron|Nuhmudira
+2
+11
+1000
+108
+10
+250
 109
 3
 6
@@ -1220,7 +1335,7 @@ K: Dual Major on Armor (no wield)
 21
 ^((?!Olthoi).)*$
 1
-187
+209
 ^Major
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 2
@@ -1264,7 +1379,7 @@ K: Dual Major on H/G/S (no wield)
 21
 ^((?!Olthoi).)*$
 1
-187
+209
 ^Major
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 2
@@ -1300,7 +1415,7 @@ K: Major on Armor (no wield req)
 14
 6
 167772169
-187
+209
 ^Major
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 1
@@ -1341,7 +1456,7 @@ K: Major on H/G/S (no wield req)
 14
 6
 167772169
-187
+209
 ^Major
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 1
@@ -1689,11 +1804,11 @@ K: Major Ward on Jewelry
 21
 67108864
 218103822
-187
+209
 ^Major
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 1
-193
+215
 ^Major.*Ward
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 1
@@ -1718,7 +1833,7 @@ K: Major on Jewelry
 21
 67108864
 218103822
-187
+209
 ^Major
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 1
@@ -1758,7 +1873,7 @@ K: Major on Underwear
 8
 0
 160
-187
+209
 ^Major
 Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
 1
@@ -1799,10 +1914,10 @@ Knife|Lancet|Poniard
 46
 159
 17
-1.17
+1.19
 167772172
 10
-1.13
+1.15
 29
 10
 400
@@ -1935,7 +2050,7 @@ K: FW: Staff 400 wield
 46
 159
 17
-1.13
+1.15
 167772172
 10
 1.19
@@ -1969,7 +2084,7 @@ K: FW: Staff 420 wield
 46
 159
 17
-1.13
+1.15
 167772172
 10
 1.22
@@ -2003,7 +2118,7 @@ Knuckles|Katar
 45
 159
 17
-1.13
+1.15
 167772172
 10
 1.19
@@ -2142,13 +2257,13 @@ Hammer
 1.16
 167772172
 10
-1.13
+1.15
 29
 10
 400
 160
 15
-66
+67
 218103842
 17
 0.93
@@ -2287,7 +2402,7 @@ K: W: 2H 400 wield
 400
 160
 15
-38
+39
 218103842
 16
 0.4
@@ -2602,7 +2717,7 @@ Staff
 6
 K: Wand 330 Wield
 
-0;1;7;4;5;5;12;5;1001
+0;1;7;4;5;5;12;5;1001;9999
 4
 31
 14
@@ -2622,6 +2737,8 @@ K: Wand 330 Wield
 152
 3
 6
+6
+true
 K: Wand 355 Wield
 
 0;1;7;4;5;5;12;5;1001
@@ -2630,11 +2747,11 @@ K: Wand 355 Wield
 14
 7
 167772169
-10
-1.19
+9
+1.2
 29
 11
-0.07
+0.08
 144
 10
 355
@@ -2811,8 +2928,8 @@ S: Brass
 9
 57
 131
-15
-10
+14
+9
 167772169
 4
 12
@@ -3452,6 +3569,33 @@ Amuli Coat
 Amuli Coat (Arms/Trim)
 3
 6
+6
+true
+Light Sceptre
+
+0;10;1;9999
+1
+21
+Electric Sceptre
+1
+6
+true
+Piercing Sceptre
+
+0;10;1;9999
+1
+21
+Piercing Sceptre
+1
+6
+true
+Fire Sceptre
+
+0;10;1;9999
+1
+17
+Fire Sceptre
+1
 6
 true
 SalvageCombine
