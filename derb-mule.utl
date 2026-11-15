@@ -1080,7 +1080,7 @@ K: Good Legendary on Armor
 1
 316
 ^Legendary (Strength|Endurance|Coordination|Quickness|Focus|Willpower|Invulnerability|Magic Resistance|War Magic)
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 1
 9
 290
@@ -1122,7 +1122,7 @@ K: Dual Epic on Armor
 1
 217
 ^(Epic|Legend)
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 2
 9
 290
@@ -1164,7 +1164,7 @@ K: Dual Epic on H/G/S
 1
 217
 ^(Epic|Legend)
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 2
 9
 300
@@ -1200,7 +1200,7 @@ K: Epic on Set Armor
 167772169
 217
 ^(Epic|Legend)
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 1
 9
 240
@@ -1244,7 +1244,7 @@ K: Epic on Set H/G/S
 167772169
 217
 ^(Epic|Legend)
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 1
 9
 240
@@ -1296,11 +1296,11 @@ K: Dual Epic (1 Attr) Clothing
 218103822
 272
 ^(Epic|Legend) (Strength|Endurance|Coordination|Quickness|Focus|Self)
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 1
 217
 ^(Epic|Legend)
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 2
 10
 365
@@ -1329,7 +1329,7 @@ K: Dual Epic Clothing
 218103822
 217
 ^(Epic|Legend)
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 2
 10
 365
@@ -1371,11 +1371,11 @@ K: Legendary + Epic on Jewelry
 4
 212
 Legendary
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 1
 217
 ^(Epic|Legend)
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 2
 10
 360
@@ -1389,7 +1389,7 @@ K: Triple Epic on Jewelry
 4
 217
 ^(Epic|Legend)
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 3
 10
 360
@@ -1403,7 +1403,7 @@ K: Dual Epic on Jewelry
 4
 217
 ^(Epic|Legend)
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 2
 10
 360
@@ -1451,7 +1451,7 @@ K: Dual Major on Armor (no wield)
 1
 209
 ^Major
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 2
 9
 240
@@ -1495,7 +1495,7 @@ K: Dual Major on H/G/S (no wield)
 1
 209
 ^Major
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 2
 9
 270
@@ -1531,7 +1531,7 @@ K: Major on Armor (no wield req)
 167772169
 209
 ^Major
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 1
 9
 250
@@ -1572,7 +1572,7 @@ K: Major on H/G/S (no wield req)
 167772169
 209
 ^Major
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 1
 9
 250
@@ -1920,11 +1920,11 @@ K: Major Ward on Jewelry
 218103822
 209
 ^Major
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 1
 215
 ^Major.*Ward
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 1
 10
 220
@@ -1949,7 +1949,7 @@ K: Major on Jewelry
 218103822
 209
 ^Major
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 1
 10
 210
@@ -1989,7 +1989,7 @@ K: Major on Underwear
 160
 209
 ^Major
-Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning|Tinkering
 1
 10
 250
