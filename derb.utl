@@ -1,6 +1,6 @@
 UTL
 1
-185
+191
 A RARE
 
 0;1;3;2;1001
@@ -419,9 +419,10 @@ Gromnie Tooth
 6
 T: GY Trophies
 
-0;1;1;1001
-78
-(Pyre Shroud)|(Ornate Bone Key)|( of Hands$)|( of Eyes$)|(Jester's Token)
+0;10;1;1001
+10
+64
+(Ornate Bone Key)|( of Hands$)|( of Eyes$)|(Jester's Token)
 1
 3
 6
@@ -464,6 +465,13 @@ T: Items for Assault Orb
 0
 54
 Reinforced Banner Haft|Falcon Banner|Falcon Crest
+1
+T: Kromlic Caskforged's Pauldron
+
+0;10;1
+1
+34
+Kromlic Caskforged's Pauldron
 1
 T: KFC Trophies
 
@@ -662,7 +670,7 @@ Peerless Lockpick
 T: Pyre Shroud
 
 0;10;1
-40
+10
 16
 Pyre Shroud
 1
@@ -704,6 +712,17 @@ Dark (Speck|Sliver|Shard)
 1
 3
 6
+T: Shattered Legendary Key
+
+0;1;1;1000;1001
+28
+Shattered Legendary Key
+1
+9
+250
+23
+3
+6
 T: Siraluun Claw
 
 0;1;1;1001
@@ -740,17 +759,9 @@ Tessera
 1
 3
 6
-T: Ulgrim's Scroll
-
-0;1;1;1001
-20
-Ulgrim's Scroll
-1
-3
-6
 T: Virindi Singularity Key
 
-0;1;1;1004;1001
+0;1;1;1004;1001;9999
 28
 Virindi Singularity Key
 1
@@ -760,6 +771,8 @@ Virindi Singularity Key
 999
 3
 6
+6
+true
 T: Vissidal Trophies
 
 0;1;1;1;1001
@@ -793,6 +806,63 @@ T: Wasp Wing
 50
 3
 6
+Q: Ancient Key (Healers Heart)
+
+0;10;7;1;12;1;1
+1
+4
+13
+16
+Ancient Key
+1
+17
+7524
+218103809
+31
+All my secrets lie within.
+7
+14
+Lady Adja
+8
+Q: Blight Lictor's HEad
+
+0;10;1
+1
+25
+Blight Lictor's Head
+1
+Q: Blight Rat Key
+
+0;10;1
+1
+19
+Blight Rat Key
+1
+Q: Scepter of Menilesh
+
+0;10;1
+1
+24
+Scepter of Menilesh
+1
+Q: Slimy Key
+
+0;10;7;1
+1
+4
+13
+14
+Slimy Key
+1
+Q: Ulgrim's Scroll
+
+0;10;1;1001
+1
+20
+Ulgrim's Scroll
+1
+3
+6
 K: Buckler + Kite Shield
 
 0;1;7;1;4;3;2;1001;9999
@@ -816,7 +886,7 @@ Buckler|Kite Shield
 true
 K: Covenant (MagicD) w/ Imp7 and 3+ Banes
 
-0;1;7;4;1;9;0;3;12;13;1001
+0;1;7;4;1;9;0;3;12;13;1001;9999
 3
 2
 14
@@ -842,6 +912,8 @@ Brogard|Incantation of Impenetrability
 176
 3
 6
+6
+true
 K: Covenant (Melee) w/ Imp7 and 4+ Banes
 
 0;1;7;4;1;9;0;3;12;13;1001
@@ -991,9 +1063,51 @@ Brogard|Incantation of Impenetrability
 6
 6
 true
+K: Good Legendary on Armor
+
+0;1;11;4;1;1;9;3;5;5;5;5;2;13;1001
+18
+32256
+218103822
+14
+8
+167772169
+23
+^((?!Covenant).)*$
+1
+22
+^((?!Olthoit).)*$
+1
+316
+^Legendary (Strength|Endurance|Coordination|Quickness|Focus|Willpower|Invulnerability|Magic Resistance|War Magic)
+Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Healing|Impenetrability|Impregnability|Item |Jumping|Lockpick|Mana Con|Reckless|Salvaging|Shield|Sneak|Sprint|Summoning
+1
+9
+290
+28
+16
+0.4
+167772163
+16
+0.4
+167772166
+16
+0.4
+167772165
+16
+0.4
+167772164
+10
+350
+109
+8
+7
+159
+3
+6
 K: Dual Epic on Armor
 
-0;1;11;4;1;1;9;3;5;5;5;5;2;2;1001
+0;1;11;4;1;1;9;3;5;5;5;5;2;13;1001
 18
 32256
 218103822
@@ -1028,9 +1142,9 @@ Alchem|Arcane|Assess|Attunement|Bane|Cooking|Deception|Dual|Fealty|Fletching|Hea
 10
 350
 109
-10
-250
-160
+8
+7
+159
 3
 6
 K: Dual Epic on H/G/S
@@ -2783,46 +2897,6 @@ K: Wand 375 Wield
 152
 3
 6
-T: Ancient Key (Healers Heart)
-
-0;10;7;1;12;1;1
-1
-4
-13
-16
-Ancient Key
-1
-17
-7524
-218103809
-31
-All my secrets lie within.
-7
-14
-Lady Adja
-8
-T: Stam Pots
-
-0;10;7;1001;1004;1004;12;3
-100
-3
-6
-4
-30
-12
-39
-0
-225
-12
-33
-0
-225
-8
-4
-176
-8
-60
-90
 S: Alabaster
 
 0;2;2;3;5;1001;9999
