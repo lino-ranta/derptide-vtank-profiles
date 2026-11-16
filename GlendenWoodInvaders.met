@@ -496,7 +496,7 @@ K
 V
 n
 n
-4
+5
 i
 2
 s
@@ -665,6 +665,10 @@ i
 1
 s
 KillInvaderCount
+i
+2
+s
+/vt opt set navpriorityboost false
 s
 KillInvaders
 i
