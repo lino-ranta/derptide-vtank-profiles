@@ -104,18 +104,40 @@ STATE: {Default} ~~ {
 		DO:	SetState {AtKFCDrop}
 	IF:	CellE 00AE0786
 		DO:	SetState {AtKFCDrop}
+	IF:	Never
+		DO:	None
+~~ }
+STATE: {DoneRestockAtMage} ~~ {
+	IF:	ItemCountGE 1000 {Prismatic Taper}
+		DO:	SetState {Default}
+	IF:	ItemCountLE 999 {Prismatic Taper}
+		DO:	SetState {GoLeech}
 ~~ }
 STATE: {GoLeech} ~~ {
+	IF:	Always
+		DO:	SetOpt {EnableCombat} {false}
 	IF:	Always
 		DO:	EmbedNav nav5___None_ {[none]}
 	IF:	NavEmpty
 		DO:	SetState {BeLeech}
 ~~ }
+STATE: {GoRestockAtMage} ~~ {
+	IF:	Always
+		DO:	SetOpt {EnableCombat} {false}
+	IF:	Always
+		DO:	SetOpt {EnableBuffing} {false}
+	IF:	Always
+		DO:	EmbedNav nav6___None_ {[none]}
+	IF:	Always
+		DO:	SetOpt {EnableNav} {true}
+	IF:	NavEmpty
+		DO:	SetState {DoneRestockAtMage}
+~~ }
 STATE: {GoToBantam} ~~ {
 	IF:	Always
 		DO:	SetOpt {enableCombat} {true}
 	IF:	Always
-		DO:	EmbedNav nav6___None_ {[none]}
+		DO:	EmbedNav nav7___None_ {[none]}
 	IF:	NavEmpty
 		DO:	SetState {HuntOuterLoop}
 ~~ }
@@ -123,7 +145,7 @@ STATE: {GoToBarredRocks} ~~ {
 	IF:	Always
 		DO:	SetOpt {EnableCombat} {true}
 	IF:	Always
-		DO:	EmbedNav nav7___None_ {[none]}
+		DO:	EmbedNav nav8___None_ {[none]}
 	IF:	NavEmpty
 		DO:	SetState {HuntInnerLoop}
 ~~ }
@@ -131,25 +153,25 @@ STATE: {GoToSilkies} ~~ {
 	IF:	Always
 		DO:	SetOpt {EnableCombat} {true}
 	IF:	Always
-		DO:	EmbedNav nav8___None_ {[none]}
+		DO:	EmbedNav nav9___None_ {[none]}
 	IF:	NavEmpty
 		DO:	SetState {HuntOuterLoop}
 ~~ }
 STATE: {HuntInnerLoop} ~~ {
 	IF:	Always
-		DO:	EmbedNav nav9__KFCloopB_nav {KFCloopB.nav}
+		DO:	EmbedNav nav10__KFCloopB_nav {KFCloopB.nav}
 	IF:	Always
 		DO:	SetOpt {RingDistance} {0.02}
 	IF:	ItemCountLE 20 {Prismatic Taper}
-		DO:	SetState {GoLeech}
+		DO:	SetState {GoRestockAtMage}
 	IF:	ChatMatch {^You have killed 300}
 		DO:	SetState {ReturnToColonel}
 ~~ }
 STATE: {HuntOuterLoop} ~~ {
 	IF:	Always
-		DO:	EmbedNav nav10__KFCloopA_nav {KFCloopA.nav}
+		DO:	EmbedNav nav11__KFCloopA_nav {KFCloopA.nav}
 	IF:	ItemCountLE 20 {Prismatic Taper}
-		DO:	SetState {GoLeech}
+		DO:	SetState {GoRestockAtMage}
 	IF:	ChatMatch {^You have killed 300 }
 		DO:	SetState {ReturnToColonel}
 	IF:	Always
@@ -171,7 +193,7 @@ STATE: {PickRandomChicken} ~~ {
 ~~ }
 STATE: {ReturnToColonel} ~~ {
 	IF:	Always
-		DO:	EmbedNav nav11___None_ {[none]}
+		DO:	EmbedNav nav12___None_ {[none]}
 	IF:	NavEmpty
 		DO:	SetState {AtKFCDrop}
 ~~ }
@@ -181,7 +203,7 @@ STATE: {TalkToColonel} ~~ {
 	IF:	Always
 		DO:	SetOpt {AttackDistance} {0.025}
 	IF:	Always
-		DO:	EmbedNav nav12___None_ {[none]}
+		DO:	EmbedNav nav13___None_ {[none]}
 	IF:	ChatMatch {^The Colonel tells you, "Come back after .* Bantam}
 		DO:	SetState {GoToBantam}
 	IF:	ChatMatch {^The Colonel tells you, "Come back after .* Barred}
@@ -194,6 +216,8 @@ STATE: {TalkToColonel} ~~ {
 		DO:	SetState {GoToBarredRocks}
 	IF:	ChatMatch {^The Colonel tells you, "Them Silkies}
 		DO:	SetState {GoToSilkies}
+	IF:	ChatMatch {^The Colonel tells you, "Well done! Them Silkies are no joke,}
+		DO:	SetState {PickRandomChicken}
 	IF:	SecsInStateGE 60
 		DO:	SetState {PickRandomChicken}
 ~~ }
@@ -247,11 +271,39 @@ NAV: nav4___None_ once ~~ {
 	pnt -101.003350925446 -63.7554141839345 0.0250208338101705
 	pnt -100.980887794495 -63.7572883605957 0.0250208338101705
 ~~ }
-NAV: nav5___None_ circular ~~ {
-	rcl -101.662020905813 37.0434496561686 -0.0499791701634725 {Portal Recall}
-	pau -101.662020905813 37.0434496561686 -0.0499791701634725 5000
+NAV: nav5___None_ once ~~ {
+	rcl -101.931426624457 37.0411345799764 2.08333134651184E-05 {Portal Recall}
+	pau -101.931426624457 37.0411345799764 2.08333134651184E-05 5000
 ~~ }
 NAV: nav6___None_ once ~~ {
+	pau -101.795434808731 37.0368974367778 -0.0499791701634725 5000
+	cht -101.795434808731 37.0368974367778 -0.0499791701634725 {/ah}
+	pau -101.795434808731 37.0368974367778 -0.0499791701634725 5000
+	pnt -101.09999739329 -63.6640860319138 2.08333134651184E-05
+	pnt -101.08216603597 -63.6639674822489 2.08333134651184E-05
+	pnt -101.044559685389 -63.6638183514277 2.08333134651184E-05
+	pnt -101.003537416458 -63.6636556863785 2.08333134651184E-05
+	pnt -100.970967531204 -63.6635265350342 2.08333134651184E-05
+	pnt -100.958864879608 -63.6495350519816 2.08333134651184E-05
+	pnt -100.953762213389 -63.6446894089381 2.08333134651184E-05
+	pnt -100.951419703166 -63.6425191958745 2.08333134651184E-05
+	pau -101.795434808731 37.0368974367778 -0.0499791701634725 5000
+	vnd -101.795434808731 37.0368974367778 -0.0499791701634725 7013002C {Virindi Master Archmage}
+	pau -101.795434808731 37.0368974367778 -0.0499791701634725 5000
+	cht -101.795434808731 37.0368974367778 -0.0499791701634725 {/fillcomps}
+	pau -101.795434808731 37.0368974367778 -0.0499791701634725 1000
+	cht -101.795434808731 37.0368974367778 -0.0499791701634725 {/mt vendor addsell Pyreal Pea}
+	pau -101.795434808731 37.0368974367778 -0.0499791701634725 1000
+	cht -101.795434808731 37.0368974367778 -0.0499791701634725 {/mt vendor addsell Gold Pea}
+	pau -101.795434808731 37.0368974367778 -0.0499791701634725 1000
+	cht -101.795434808731 37.0368974367778 -0.0499791701634725 {/mt vendor addsell Silver Pea}
+	pau -101.795434808731 37.0368974367778 -0.0499791701634725 1000
+	cht -101.795434808731 37.0368974367778 -0.0499791701634725 {/mt vendor sell}
+	pau -101.795434808731 37.0368974367778 -0.0499791701634725 5000
+	cht -101.795434808731 37.0368974367778 -0.0499791701634725 {/mt vendor buy}
+	pau -101.795434808731 37.0368974367778 -0.0499791701634725 5000
+~~ }
+NAV: nav7___None_ once ~~ {
 	pnt -101.90586502552 37.0413658459981 2.08333134651184E-05
 	pnt -101.893841171265 37.041855764389 2.08333134651184E-05
 	pnt -101.877456140518 37.0425233840942 -0.00567310353120168
@@ -268,7 +320,7 @@ NAV: nav6___None_ once ~~ {
 	pnt -101.695888868968 37.0465336163839 -0.0499791701634725
 	pnt -101.663914171855 37.0409122467041 -0.0499791701634725
 ~~ }
-NAV: nav7___None_ once ~~ {
+NAV: nav8___None_ once ~~ {
 	pnt -101.88897873958 37.0428550243378 2.08333134651184E-05
 	pnt -101.853562529882 37.0385973771413 -0.0200092653433482
 	pnt -101.799819691976 37.0368057409922 -0.0499791701634725
@@ -288,7 +340,7 @@ NAV: nav7___None_ once ~~ {
 	pnt -101.489762560527 36.9249473571777 -0.0249791661898295
 	pnt -101.491800912221 36.9632144610087 -0.0249791661898295
 ~~ }
-NAV: nav8___None_ once ~~ {
+NAV: nav9___None_ once ~~ {
 	pnt -101.899590750535 37.0401882648468 2.08333134651184E-05
 	pnt -101.882559116681 37.0422392368317 -0.00261131276686986
 	pnt -101.861321560542 37.0422077496847 -0.0153538415829341
@@ -316,7 +368,7 @@ NAV: nav8___None_ once ~~ {
 	pnt -101.28259340922 37.1232552607854 -0.0749791701634725
 	pnt -101.243302853902 37.1224890629451 -0.0749791701634725
 ~~ }
-NAV: nav9__KFCloopB_nav circular ~~ {
+NAV: nav10__KFCloopB_nav circular ~~ {
 	pnt -101.366371790568 37.124284362793 -0.0499791701634725
 	pnt -101.366307830811 37.0830516815186 -0.0499791701634725
 	pnt -101.365668869019 37.042303943634 -0.0499791701634725
@@ -335,7 +387,7 @@ NAV: nav9__KFCloopB_nav circular ~~ {
 	pnt -101.450091902415 37.1255336602529 -0.0499791701634725
 	pnt -101.408525403341 37.1257556200027 -0.0499791701634725
 ~~ }
-NAV: nav10__KFCloopA_nav circular ~~ {
+NAV: nav11__KFCloopA_nav circular ~~ {
 	pnt -101.286737378438 37.2075702110926 -0.0499791701634725
 	pnt -101.32319316864 37.2081811587016 -0.0499791701634725
 	pnt -101.368500963847 37.2091964006424 -0.0499791701634725
@@ -371,11 +423,11 @@ NAV: nav10__KFCloopA_nav circular ~~ {
 	pnt -101.28388373057 37.1658893187841 -0.0499791701634725
 	pnt -101.284426752726 37.2075642585754 -0.0499791701634725
 ~~ }
-NAV: nav11___None_ once ~~ {
+NAV: nav12___None_ once ~~ {
 	rcl -101.931426624457 37.0411345799764 2.08333134651184E-05 {Portal Recall}
 	pau -101.931426624457 37.0411345799764 2.08333134651184E-05 5000
 ~~ }
-NAV: nav12___None_ circular ~~ {
+NAV: nav13___None_ circular ~~ {
 	tlk -101.907430358728 37.0426408449809 2.08333134651184E-05 -101.904376665751 37.0501608371735 2.60390334005933E-05 37 {The Colonel}
 	pau -101.907430358728 37.0426408449809 2.08333134651184E-05 5000
 ~~ }
