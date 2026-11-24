@@ -2,3 +2,5 @@
 --*
 *.ast
 *.cdf
+
+metaf.*
