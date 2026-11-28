@@ -85,9 +85,15 @@ STATE: {BeLeech} ~~ {
 	IF:	Always
 		DO:	SetOpt {EnableCombat} {false}
 ~~ }
+STATE: {CheckForRestock} ~~ {
+	IF:	ItemCountLE 20 {Prismatic Taper}
+		DO:	SetState {GoRestockAtMage}
+	IF:	Always
+		DO:	Return
+~~ }
 STATE: {Default} ~~ {
 	IF:	Always
-		DO:	SetOpt {EnableNav} {tfalse}
+		DO:	SetOpt {EnableNav} {false}
 	IF:	Always
 		DO:	SetOpt {EnableBuffing} {false}
 	IF:	Always
@@ -104,14 +110,46 @@ STATE: {Default} ~~ {
 		DO:	SetState {AtKFCDrop}
 	IF:	CellE 00AE0786
 		DO:	SetState {AtKFCDrop}
-	IF:	Never
-		DO:	None
 ~~ }
 STATE: {DoneRestockAtMage} ~~ {
 	IF:	ItemCountGE 1000 {Prismatic Taper}
 		DO:	SetState {Default}
 	IF:	ItemCountLE 999 {Prismatic Taper}
 		DO:	SetState {GoLeech}
+~~ }
+STATE: {EnableCombatWithRings} ~~ {
+	IF:	Always
+		DO:	SetOpt {RingDistance} {0.02}
+	IF:	Always
+		DO:	SetOpt {AttackDistance} {0.025}
+	IF:	Always
+		DO:	SetOpt {EnableCombat} {true}
+	IF:	Always
+		DO:	Return
+~~ }
+STATE: {ExchangeCashForMMD} ~~ {
+	IF:	ChatCapture {^Withdrew 1 MMD for 250,000.  You have (?<cash_m>[0-9]+)?,?(?<cash_k>[0-9]+)?,?(?<cash_i>[0-9]+) remaining.$} {0}
+		DO:	SetState {ExchangeMoreCashForMMDs}
+	IF:	Always
+		DO:	Chat {/cash take mmd}
+	IF:	ChatMatch {^Insufficient funds}
+		DO:	SetState {DoneRestockAtMage}
+~~ }
+STATE: {ExchangeMoreCashForMMDs} ~~ {
+	IF:	Always
+		DO:	DoExpr {setvar[mmdsToBuyK,0]}
+	IF:	Always
+		DO:	DoExpr {setvar[mmdsToBuyM,0]}
+	IF:	Expr {testvar[capturegroup_cash_k]}
+		DO:	DoExpr {setvar[mmdsToBuyK,floor[(cnumber[getvar[capturegroup_cash_k]])/250]]}
+	IF:	Expr {testvar[capturegroup_cash_m]}
+		DO:	DoExpr {setvar[mmdsToBuyM,cnumber[getvar[capturegroup_cash_m]]*4]}
+	IF:	Expr {testvar[mmdsToBuyK]&&getvar[mmdsToBuyK]>0}
+		DO:	ChatExpr {\/cash take mmd +cstr[getvar[mmdsToBuyK]]}
+	IF:	Expr {testvar[mmdsToBuyM]&&getvar[mmdsToBuyM]>0}
+		DO:	ChatExpr {\/cash take mmd +cstr[getvar[mmdsToBuyM]]}
+	IF:	Always
+		DO:	SetState {DoneRestockAtMage}
 ~~ }
 STATE: {GoLeech} ~~ {
 	IF:	Always
@@ -131,7 +169,7 @@ STATE: {GoRestockAtMage} ~~ {
 	IF:	Always
 		DO:	SetOpt {EnableNav} {true}
 	IF:	NavEmpty
-		DO:	SetState {DoneRestockAtMage}
+		DO:	SetState {ExchangeCashForMMD}
 ~~ }
 STATE: {GoToBantam} ~~ {
 	IF:	Always
@@ -139,7 +177,7 @@ STATE: {GoToBantam} ~~ {
 	IF:	Always
 		DO:	EmbedNav nav7___None_ {[none]}
 	IF:	NavEmpty
-		DO:	SetState {HuntOuterLoop}
+		DO:	CallState {EnableCombatWithRings} {HuntOuterLoop}
 ~~ }
 STATE: {GoToBarredRocks} ~~ {
 	IF:	Always
@@ -147,7 +185,7 @@ STATE: {GoToBarredRocks} ~~ {
 	IF:	Always
 		DO:	EmbedNav nav8___None_ {[none]}
 	IF:	NavEmpty
-		DO:	SetState {HuntInnerLoop}
+		DO:	CallState {EnableCombatWithRings} {HuntInnerLoop}
 ~~ }
 STATE: {GoToSilkies} ~~ {
 	IF:	Always
@@ -155,35 +193,29 @@ STATE: {GoToSilkies} ~~ {
 	IF:	Always
 		DO:	EmbedNav nav9___None_ {[none]}
 	IF:	NavEmpty
-		DO:	SetState {HuntOuterLoop}
+		DO:	CallState {EnableCombatWithRings} {HuntOuterLoop}
 ~~ }
 STATE: {HuntInnerLoop} ~~ {
 	IF:	Always
 		DO:	EmbedNav nav10__KFCloopB_nav {KFCloopB.nav}
-	IF:	Always
-		DO:	SetOpt {RingDistance} {0.02}
-	IF:	ItemCountLE 20 {Prismatic Taper}
-		DO:	SetState {GoRestockAtMage}
 	IF:	ChatMatch {^You have killed 300}
 		DO:	SetState {ReturnToColonel}
+	IF:	PSecsInStateGE 60
+		DO:	CallState {CheckForRestock} {HuntInnerLoop}
 ~~ }
 STATE: {HuntOuterLoop} ~~ {
 	IF:	Always
 		DO:	EmbedNav nav11__KFCloopA_nav {KFCloopA.nav}
-	IF:	ItemCountLE 20 {Prismatic Taper}
-		DO:	SetState {GoRestockAtMage}
 	IF:	ChatMatch {^You have killed 300 }
 		DO:	SetState {ReturnToColonel}
-	IF:	Always
-		DO:	SetOpt {RingDistance} {0.02}
+	IF:	SecsInStateGE 60
+		DO:	CallState {CheckForRestock} {HuntOuterLoop}
 ~~ }
 STATE: {PickRandomChicken} ~~ {
 	IF:	Expr {testvar[nextChicken]==false}
-		DO:	DoExpr {setvar[nextChicken,getcharvital_current[3]%3]}
+		DO:	DoExpr {setvar[nextChicken,getcharvital_current[2]%3]}
 	IF:	Always
 		DO:	DoExpr {setvar[nextChicken,(getvar[nextChicken]+1)%3]}
-	IF:	Always
-		DO:	ChatExpr {cstr[getvar[nextChicken]]}
 	IF:	Expr {getvar[nextChicken]==0}
 		DO:	SetState {GoToBantam}
 	IF:	Expr {getvar[nextChicken]==1}
